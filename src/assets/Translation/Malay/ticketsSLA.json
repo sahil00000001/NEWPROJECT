@@ -1,0 +1,12 @@
+{
+  "home": "Laman Utama",
+  "tickets": "Tiket",
+  "ticketsSLA": "SLA Tiket",
+    "Name": "Nama",
+    "slas": "SLA", 
+    "Owner": "Pemilik",
+    "Risk Based": "Berasaskan Risiko",
+    "Status": "Status",
+    "SlasDeleted": "SLA berjaya dipadam"
+
+}

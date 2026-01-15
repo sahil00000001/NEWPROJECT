@@ -1,0 +1,166 @@
+@import './colors';
+
+// Default Theme Variables
+:root {
+  // Status Colors
+  --color-generated: #{$LIGHT_BLUE}; // light blue
+  --color-planned: #{$DARK_GREEN}; // dark green
+  --color-approved: #{$MEDIUM_GREEN}; // medium green
+  --color-forecast: #{$ORANGE}; // orange
+  --color-conflict: #{$CONFLICT_COLOR}; // red
+  --color-cancelled: #{$CANCELLED_COLOR}; // red
+
+  // Business Critical & Statutory Colors
+  --color-critical: #{$RED_DARK}; // red for critical/statutory
+  --color-non-critical: #{$GREEN_DARK}; // green for non-critical/non-statutory
+
+  // Timeline Highlights
+  --color-current-date: #{$BLUE_TRANSPARENT_50}; // blue tint for current date
+  --color-fortyfive-day: #{$BLUE_TRANSPARENT_20}; // light blue tint for 45-day period
+
+  // UI Colors
+  --color-button-hover: #{$GRAY_LIGHT};
+  --color-grid-line: #{$GRAY_LIGHTER};
+  --color-grid-header: red;
+  // --color-grid-header: #{$GRAY_LIGHT};
+  --color-task-border: #{$BLACK_TRANSPARENT_20};
+
+  // Text Colors
+  --color-text-primary: #{$TEXT_PRIMARY};
+  --color-text-secondary: #{$TEXT_SECONDARY};
+  --color-text-on-dark: #{$WHITE};
+  --color-text-on-light: #{$BLACK};
+
+  --color-grid-left-header: #{$GRID_MONTH_HEADER};
+  --color-grid-right-header: #{$GRID_HEADER};
+}
+
+// Dark Theme
+.theme-dark {
+  // Status Colors
+  --color-generated: #{$BLUE_LIGHT}; // lighter blue for better visibility
+  --color-planned: #{$GREEN_DARK}; // lighter green
+  --color-approved: #{$GREEN_LIGHT}; // lighter medium green
+  --color-forecast: #{$ORANGE}; // lighter orange
+  --color-conflict: #{$RED}; // lighter red
+
+  // Business Critical & Statutory Colors
+  --color-critical: #{$RED_DARK}; // brighter red for critical/statutory
+  --color-non-critical: #{$GREEN_MEDIUM}; // brighter green for non-critical/non-statutory
+
+  // Timeline Highlights
+  --color-current-date: #{$BLUE_TRANSPARENT_60}; // brighter blue tint for current date
+  --color-fortyfive-day: #{$BLUE_TRANSPARENT_30}; // brighter light blue tint for 45-day period
+
+  // UI Colors
+  --color-button-hover: #{$GRAY_DARKER};
+  --color-grid-line: #{$GRAY_DARKER};
+  --color-grid-header: #{$GRAY_DARKEST};
+  --color-task-border: #{$WHITE_TRANSPARENT_20};
+
+  // Text Colors
+  --color-text-primary: #{$WHITE};
+  --color-text-secondary: #{$GRAY_MEDIUM};
+  --color-text-on-dark: #{$WHITE};
+  --color-text-on-light: #{$BLACK};
+}
+
+// Task status colors
+.status_generated {
+  background-color: var(--color-generated);
+  border: 1px solid var(--color-task-border);
+
+  .gantt_task_content {
+    color: var(--color-text-on-light);
+  }
+}
+
+.status_planned {
+  background-color: var(--color-planned);
+  border: 1px solid var(--color-task-border);
+
+  .gantt_task_content {
+    color: var(--color-text-on-dark);
+  }
+}
+
+.status_approved {
+  background-color: var(--color-approved);
+  border: 1px solid var(--color-task-border);
+
+  .gantt_task_content {
+    color: var(--color-text-on-dark);
+  }
+}
+
+.status_forecast {
+  background-color: var(--color-forecast);
+  border: 1px solid var(--color-task-border);
+
+  .gantt_task_content {
+    color: var(--color-text-on-dark);
+  }
+}
+
+.status_conflict {
+  background-color: var(--color-conflict);
+  border: 1px solid var(--color-task-border);
+
+  .gantt_task_content {
+    color: var(--color-text-on-dark);
+  }
+}
+
+// Timeline highlights
+.current-date-highlight {
+  background-color: var(--color-current-date) !important;
+}
+
+.fortyfive-day-highlight {
+  background-color: var(--color-fortyfive-day) !important;
+}
+
+// Task overlap highlighting
+.task_overlap {
+  border: 2px solid var(--color-conflict) !important;
+  box-shadow: 0 0 5px var(--color-conflict) !important;
+}
+
+// Custom styling for gantt chart elements
+.gantt_grid_head_cell {
+  background-color: var(--color-grid-header);
+  color: var(--color-text-primary);
+}
+
+.gantt_grid_data {
+  color: var(--color-text-primary);
+}
+
+.gantt_task {
+  color: var(--color-text-primary);
+}
+
+.gantt_scale_cell {
+  background-color: var(--color-grid-header);
+  color: var(--color-text-primary);
+  border-right: 1px solid var(--color-grid-line);
+}
+
+.gantt_scale_line {
+  border-top: 1px solid var(--color-grid-line);
+}
+
+.gantt_grid_head_cell {
+  background-color: var(--color-grid-left-header);
+  color: var(--color-text-primary);
+}
+
+.gantt_scale_cell {
+  background-color: var(--color-grid-right-header);
+  color: var(--color-text-primary);
+  border-right: 1px solid var(--color-grid-line);
+}
+
+.gantt_resizer_x .gantt_resizer_x {
+  width: 5px;
+}

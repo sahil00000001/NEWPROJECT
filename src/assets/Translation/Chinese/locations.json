@@ -1,0 +1,23 @@
+{
+  "locationDeleted": "位置已成功删除",
+  "addNewLocation": "添加新位置",
+  "editLocation": "编辑位置",
+  "locationNameRequired": "位置名称为必填项",
+  "locationName": "位置名称",
+  "description": "描述",
+  "locationNamePlaceholder": "请输入位置名称...",
+  "DescriptionPlaceholder": "请输入描述...",
+  "locationCreated": "位置创建成功",
+  "clientLocationAlias": "客户位置别名",
+  "siteLocationAlias": "站点位置别名",
+  "siteLocationNamePlaceholder": "请输入站点位置别名...",
+  "clientLocationNamePlaceholder": "请输入客户位置别名...",
+  "locationUpdated": "位置更新成功。",
+  "siteLocationAliasPattern": "只允许连字符、字母和数字",
+  "clientLocationAliasPattern": "只允许连字符、字母和数字",
+  "locationNamePattern": "位置名称只能包含字母、连字符和数字。",
+  "locationMinCharacter": "位置名称至少包含 2 个字符。",
+  "locationMaxCaracter": "位置名称最多 50 个字符。",
+  "invalidInput": "请输入有效内容",
+  "deleteContentForAssets": "该位置可能有关联或已定位的资产。您确定要删除吗？"
+}

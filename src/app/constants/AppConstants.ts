@@ -1,0 +1,10 @@
+export const API_LIST = "login/validate-user";
+export const API_VALIDATE_SSO = "login/validate-sso";
+export const API_SEND_OTP = "login/send-otp";
+export const API_VERIFY_OTP = "login/verify-otp";
+export const API_USER_SITES = "permissions/user-site-permission";
+export const GLOBAL = "Global";
+export const ROUTE_NAME = ["home", "administration"];
+export const ADMINISTRATION = "administration";
+export const SITENAME = "siteName";
+export const USERNAME = "Users";

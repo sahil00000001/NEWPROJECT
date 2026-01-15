@@ -1,0 +1,14 @@
+{
+  "assetId": "ID de l'actif",
+  "assetName": "Nom de l'actif",
+  "fieldName": "Nom du champ",
+  "oldValue": "Ancienne valeur",
+  "newValue": "Nouvelle valeur",
+  "modifiedBy": "Modifié par",
+  "modifiedOn": "Modifié le",
+  "comments": "Commentaire",
+  "assetAuditLogs": "Journaux d'audit des actifs",
+  "audits": "Audits",
+  "administration": "Administration"
+}
+

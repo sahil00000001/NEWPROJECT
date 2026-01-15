@@ -1,0 +1,17 @@
+{
+  "Telemetry": "Telemetri",
+  "EndpointRelations": "Hubungan Titik Akhir",
+  "Relations": "Hubungan",
+  "EndpointName": "Nama Titik Akhir",
+  "Metric": "Metrik",
+  "Unit": "Unit",
+  "RecordedAt": "Dirakam Pada",
+  "IngestedAt": "Dimasukkan Pada",
+  "Value": "Nilai",
+  "AssetType": "Jenis Aset",
+  "LinkedAsset": "Aset Berpaut",
+  "MetricName": "Nama Metrik",
+  "MetricLocation": "Lokasi Metrik",
+  "Select Metric Name": "Pilih Nama Metrik",
+  "Select Metric Location": "Pilih Lokasi Metrik"
+}

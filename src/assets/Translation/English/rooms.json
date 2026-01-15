@@ -1,0 +1,17 @@
+{
+    "roomDeleted":"Room deleted successfully",
+    "addNewRoom":"Add New Room",
+    "editRoom":"Edit Room",
+    "roomNameRequired":"Room Name is required",
+    "roomName":"Room Name",
+    "description":"Description",
+    "roomNamePlaceholder":"Enter room name here...",
+    "DescriptionPlaceholder":"Enter description here...",
+    "roomCreated":"Room Created Successfully",
+    "roomNamePattern":"Room Name can only contain letters, hyphens, and numbers.",
+    "roomUpdated":"Room updated successfully",
+    "roomMinCharacter":"Room Name must be at least 2 characters.",
+    "roomMaxCaracter":"Room Name must be at most 50 characters.",
+    "room":"Room",
+    "deleteContentForAssets":"There can be assets associated with or located at this room. Are you sure you want to delete "
+}

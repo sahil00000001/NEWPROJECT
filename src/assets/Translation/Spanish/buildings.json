@@ -1,0 +1,20 @@
+{
+    "buildingDelete": "Edificio eliminado con éxito",
+    "addNewBuilding": "Añadir nuevo edificio",
+    "editBuilding": "Editar edificio",
+    "aliasNameRequired": "El nombre alias es obligatorio",
+    "buildingNameRequired": "El nombre del edificio es obligatorio",
+    "buildingName": "Nombre del edificio",
+    "aliasName": "Nombre alias",
+    "description": "Descripción",
+    "buildingNamePlaceholder": "Introduzca aquí el nombre del edificio...",
+    "buildingAliasNamePlaceholder": "Introduzca aquí el nombre alias del edificio...",
+    "DescriptionPlaceholder": "Ingrese la descripción aquí...",
+    "buildingCreated": "El edificio ha sido añadido a la aplicación",
+    "buildingNamePattern": "El nombre del edificio solo contiene caracteres, números y guiones",
+    "buildingContactPattern": "El nombre de alias solo contiene caracteres, números y guiones",
+    "buildingUpdated": "Los detalles del edificio se han actualizado correctamente",
+    "buildingsMinLength": "La longitud mínima debe ser mayor a 2 caracteres.",
+    "building": "Edificio",
+    "deleteContentForAssets":"Pueden haber activos asociados o ubicados en este edificio. ¿Está seguro de que desea eliminar "
+}

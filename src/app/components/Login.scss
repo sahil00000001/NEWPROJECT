@@ -1,0 +1,247 @@
+.loginContainer {
+    background-color: #F9F9FA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+
+    .login {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 400px;
+        background-color: rgb(255, 255, 255);
+        border: 1px solid #EAEAEA;
+        padding: 30px;
+
+        .sso-login {
+            text-align: center;
+
+            .cloud-image {
+                img {
+                    padding: 0;
+                    width: 80px;
+                    margin: auto;
+                    height: auto;
+                }
+            }
+
+            p {
+                font-size: 11px;
+                margin-top: 8px;
+            }
+        }
+
+        img {
+            height: 35px;
+            margin: 25px auto;
+            padding: 0;
+        }
+
+        .loginForm {
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 0px;
+            border-radius: 8px;
+
+            box-shadow: none;
+
+            .password-toggle {
+                padding-top: 6px;
+                padding-right: 10px;
+                cursor: pointer;
+
+                svg.MuiSvgIcon-root {
+                    fill: #6E7C87;
+                }
+
+
+            }
+
+            input {
+                padding: 10px 14px;
+                font-size: 14px;
+                border: unset;
+                border-radius: 8px;
+            }
+
+            .errorMessage {
+                font-size: 12px;
+                margin-bottom: 15px;
+            }
+
+            .native-login-container .login {
+                width: 300px;
+            }
+
+            
+            .login-input {
+                height: 40px;
+                border-radius: 8px;
+                border: 1px solid #EAEAEA;
+                box-shadow: unset;
+                margin-top: 0;
+
+                &:focus,
+                &:focus-within,
+                &:focus-visible {
+                    outline: none !important;
+                    box-shadow: none !important;
+
+                }
+
+                input {
+                    padding: 9px;
+                    font-size: 14px;
+                    border-radius: 8px;
+
+                    &:focus,
+                    &:focus-within,
+                    &:focus-visible {
+                        outline: none !important;
+                        box-shadow: none !important;
+                    }
+                }
+
+                .MuiOutlinedInput-root {
+                    background-color: #fff;
+
+                    &:focus,
+                    &:focus-within,
+                    &.Mui-focused {
+                        outline: none !important;
+                        box-shadow: none !important;
+                    }
+                }
+
+                .MuiFormHelperText-root.Mui-error {
+                    margin: 4px 4px 0 4px;
+
+                }
+
+
+            }
+
+            .input-label {
+                font-size: 13px;
+                color: #191D23;
+                margin-left: 5px;
+                font-weight: 600;
+                ;
+
+                &:not(:first-child) {
+                    margin-top: 10px;
+                }
+            }
+
+            .input-error {
+                font-size: 12px;
+                font-weight: bold;
+                color: #c62828;
+                margin-left: 5px;
+            }
+
+            input:-webkit-autofill,
+            input:-webkit-autofill:hover,
+            input:-webkit-autofill:focus,
+            input:-webkit-autofill:active {
+                -webkit-box-shadow: 0 0 0 30px white inset !important;
+            }
+
+            &.otp-section {
+                .user-email {
+                    color: rgb(13, 148, 136);
+                    font-weight: 500;
+                    margin-bottom: 10px;
+                }
+
+                .login-input {
+                    border: none;
+                }
+            }
+        }
+
+        .form-section {
+            border-radius: 8px;
+            box-shadow: none;
+
+            .form-fields {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .MuiFormControl-root {
+                height: auto;
+
+            }
+
+            .send-otp-btn,
+            .submit-button {
+                margin-top: 10px;
+                font-weight: normal;
+                box-shadow: none;
+
+                &:disabled {
+                    opacity: 0.5;
+                    cursor: not-allowed;
+                }
+            }
+
+            .otp-footer {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: -10px;
+                width: 100%;
+
+                .change-email-btn {
+                    background: transparent;
+                    color: #2e4c4c;
+                    border: none;
+                    padding: 8px 0;
+                    font-weight: 500;
+                    font-size: 0.8rem;
+                    text-transform: none;
+                    box-shadow: none;
+
+                    &:hover {
+                        background: transparent;
+                        color: #2e4c4c;
+                    }
+
+                    .MuiButton-startIcon {
+                        margin-right: 4px;
+
+                        :nth-of-type(1) {
+                            font-size: 16px;
+                        }
+                    }
+                }
+
+                .timer-text {
+                    color: #6c757d;
+                    font-size: 0.8rem;
+                    font-weight: 600;
+                }
+            }
+        }
+
+        .MuiDivider-root {
+            margin: 15px 35px;
+        }
+
+        .sso-button {
+            margin: 10px 0;
+
+            button {
+                height: 36px;
+                width: 120px;
+                font-size: 0.8em;
+            }
+
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "Telemetry": "遥测",
+  "EndpointRelations": "端点关系",
+  "Relations": "关系",
+  "EndpointName": "端点名称",
+  "Metric": "指标",
+  "Unit": "单位",
+  "RecordedAt": "记录时间",
+  "AssetType": "资产类型",
+  "LinkedAsset": "关联资产",
+  "MetricName": "指标名称",
+  "MetricLocation": "指标位置",
+  "Select Metric Name": "选择指标名称",
+  "Select Metric Location": "选择指标位置",
+  "IngestedAt": "摄取时间",
+  "Value": "数值"
+}

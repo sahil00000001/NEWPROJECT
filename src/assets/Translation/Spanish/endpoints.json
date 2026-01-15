@@ -1,0 +1,12 @@
+{
+    "telemetry": "Telemetría",
+    "endpoints": "Puntosfinales",
+    "tagName": "Nombre de Etiqueta",
+    "source": "Fuente",
+    "unit": "Unidad",
+    "description": "Descripción",
+    "location": "Ubicación",
+    "recordedAt": "Registrado En",
+    "ingestedAt": "Ingerido En",
+    "value": "Valor"
+}

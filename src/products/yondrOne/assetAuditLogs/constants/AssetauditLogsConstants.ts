@@ -1,0 +1,1 @@
+export const API_LIST = "/audits/audit-logs";

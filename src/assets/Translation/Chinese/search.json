@@ -1,0 +1,11 @@
+{
+  "searchHere": "在此搜索...",
+  "itemPerPage": "每页条目数",
+  "searchAssetsPlaceholder": "在此搜索资产...",
+  "Tickets": "工单",
+  "Asset Codes": "资产编码",
+  "Search" : {
+        "M1": "未找到工单或资产",
+        "M2": "请输入至少 3 个字符进行搜索"
+    }
+}

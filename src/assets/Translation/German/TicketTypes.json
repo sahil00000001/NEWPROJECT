@@ -1,0 +1,18 @@
+{
+  "incident_management": {
+    "title": "Vorfallmanagement",
+    "description": "Jedes Problem, das Auswirkungen hatte, sollte als Vorfall gemeldet werden"
+  },
+  "corrective": {
+    "title": "Korrektive Wartung",
+    "description": "Start einer Korrektiven Wartung"
+  },
+  "monitoring_control": {
+    "title": "Überwachung und Kontrolle",
+    "description": "Jedes Ereignis, das erfasst werden muss, sollte über diesen Tickettyp gemeldet werden"
+  },
+  "maintenance_management": {
+    "title": "Wartungsmanagement",
+    "description": "Start eines Wartungsmanagements"
+  }
+}

@@ -1,0 +1,9 @@
+variables:
+  environment: 'dev'
+  applicationName: 'y1-ca-glo-dev-ui'
+  repository: 'y1.img.ui.dev'
+  dockerfilePath: 'Dockerfile'
+  azureSubscription: 'YondrOne-Global-Dev'
+  azureContainerRegistry: 'Yondr-ACR-SC'
+  resourceGroup: 'YondrOne-Global-Dev'
+  acrurl: 'yondroneglo.azurecr.io'

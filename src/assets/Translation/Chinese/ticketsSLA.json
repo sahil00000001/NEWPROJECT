@@ -1,0 +1,12 @@
+{
+  "home": "主页",
+  "tickets": "工单",
+  "ticketsSLA": "工单服务等级协议" ,
+    "Name": "名称",
+    "slas": "SLA", 
+    "Owner": "所有者",
+    "Risk Based": "基于风险",
+    "Status": "状态",
+    "SlasDeleted": "SLA删除成功"
+
+}

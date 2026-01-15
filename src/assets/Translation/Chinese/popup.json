@@ -1,0 +1,17 @@
+{
+  "danger": {
+    "title": "确认",
+    "content": "您是否要删除所选的 {data}？",
+    "cancel": "取消",
+    "yes": "是"
+  },
+  "warning": {
+    "title": "温度警报",
+    "content": "资产 2233 的温度已超过限制水平。",
+    "close": "关闭",
+    "takeAction": "采取行动"
+  },
+  "success": {
+
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "userAuditLogs": "Journaux d'Audit des Utilisateurs",
+  "userID": "ID Utilisateur",
+  "userEmail": "E-mail de l'Utilisateur",
+  "fieldName": "Nom du Champ",
+  "oldValue": "Ancienne Valeur",
+  "newValue": "Nouvelle Valeur",
+  "modifiedBy": "Modifié par",
+  "modifiedOn": "Modifié le",
+  "comments": "Commentaires",
+  "noauditlogsfound": "Aucun journal d'audit trouvé",
+  "Administration": "Administration",
+  "audits": "Audits"
+}

@@ -1,0 +1,18 @@
+{
+  "incident_management": {
+    "title": "Incident Management",
+    "description": "Any issue that has caused an impact should be raised as an incident"
+  },
+  "corrective": {
+    "title": "Corrective Maintenance",
+    "description": "Starting a Corrective Maintenance"
+  },
+  "monitoring_control": {
+    "title": "Monitoring & Control",
+    "description": "Any event that needs to be recorded should be raised through this ticket type"
+  },
+  "maintenance_management": {
+    "title": "Maintenance Management",
+    "description": "Starting a Maintenance Management"
+  }
+}

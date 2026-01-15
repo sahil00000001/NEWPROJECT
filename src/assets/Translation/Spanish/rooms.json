@@ -1,0 +1,16 @@
+{
+  "roomDeleted": "Habitación eliminada con éxito",
+  "addNewRoom": "Añadir nueva sala",
+  "editRoom": "Editar sala",
+  "roomNameRequired": "El nombre de la sala es obligatorio",
+  "roomName": "Nombre de la sala",
+  "description": "Descripción",
+  "roomNamePlaceholder": "Ingrese el nombre de la sala aquí...",
+  "DescriptionPlaceholder": "Ingrese la descripción aquí...",
+  "roomCreated": "La sala ha sido añadida a la aplicación",
+  "roomNamePattern": "El nombre de la sala solo puede contener guiones, caracteres y números",
+  "roomUpdated": "Los detalles de la sala se han actualizado con éxito",
+  "roomMinCharacter": "El nombre de la sala debe tener al menos 2 caracteres.",
+  "room": "Sala",
+  "deleteContentForAssets": "Pueden haber activos asociados o ubicados en esta sala. ¿Está seguro de que desea eliminar "
+}

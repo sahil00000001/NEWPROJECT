@@ -1,0 +1,23 @@
+{
+  "email": "电子邮件",
+  "password": "密码",
+  "enterEmail": "输入您的电子邮件地址",
+  "enterPassword": "输入您的强密码",
+  "signIn": "登录",
+  "singleSignOn": "单点登录",
+  "ssoDescription": "点击单点登录按钮登录到Yondr|One。",
+  "or": "或",
+  "hidePassword": "隐藏密码",
+  "showPassword": "显示密码",
+  "sendOTP": "发送验证码",
+  "sending": "发送中...",
+  "enterOTP": "输入验证码",
+  "enter6DigitOTP": "输入6位验证码",
+  "verifyOTP": "验证验证码",
+  "verifying": "验证中...",
+  "resendOTP": "重新发送验证码",
+  "resending": "重新发送中...",
+  "changeEmail": "更改电子邮件",
+  "resendOTPIn": "重新发送验证码于",
+  "otpSentMessage": "我们已将6位验证码发送至"
+}

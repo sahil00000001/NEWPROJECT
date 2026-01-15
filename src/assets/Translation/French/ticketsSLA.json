@@ -1,0 +1,11 @@
+{
+    "home": "Accueil",
+    "tickets": "Demandes",
+    "ticketsSLA": "Demandes avec SLA" ,
+    "Name" : "Nom" ,
+    "slas": "SLA",
+    "Owner": "Propriétaire",
+    "Risk Based": "Basé sur le Risque",
+    "Status": "Statut",
+    "SlasDeleted": "SLA supprimés avec succès"
+}

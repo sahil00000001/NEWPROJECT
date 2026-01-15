@@ -1,0 +1,23 @@
+{
+  "locationDeleted": "Emplacement supprimé avec succès",
+  "addNewLocation": "Ajouter un nouvel emplacement",
+  "editLocation": "Modifier l'emplacement",
+  "locationNameRequired": "Le nom de l'emplacement est requis",
+  "locationName": "Nom de l'emplacement",
+  "description": "Description",
+  "locationNamePlaceholder": "Entrez le nom de l'emplacement ici...",
+  "DescriptionPlaceholder": "Entrez la description ici...",
+  "locationCreated": "L'emplacement a été ajouté à l'application.",
+  "clientLocationAlias": "Alias de l'emplacement client",
+  "siteLocationAlias": "Alias de l'emplacement du site",
+  "siteLocationNamePlaceholder": "Entrez l'alias de l'emplacement ici...",
+  "clientLocationNamePlaceholder": "Entrez l'alias de l'emplacement du client ici...",
+  "locationUpdated": "Les détails de l'emplacement ont été mis à jour avec succès.",
+  "siteLocationAliasPattern": "seuls le tiret, les caractères et les chiffres sont autorisés",
+  "clientLocationAliasPattern": "seuls le tiret, les caractères et les chiffres sont autorisés",
+  "locationNamePattern": "Le nom de l'emplacement ne peut contenir que des lettres, des traits d'union et des chiffres.",
+  "locationMinCharacter": "Le nom de l'emplacement doit comporter au moins 2 caractères.",
+  "locationMaxCaracter": "Le nom de l'emplacement doit comporter au maximum 50 caractères.",
+  "invalidInput": "Entrez une entrée valide",
+  "deleteContentForAssets":"Il peut y avoir des actifs associés ou situés à cet emplacement. Êtes-vous sûr de vouloir supprimer "
+}

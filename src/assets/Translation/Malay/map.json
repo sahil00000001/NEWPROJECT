@@ -1,0 +1,19 @@
+{
+  "City": "Bandar",
+  "Map": "Peta",
+  "MaxMW": "Beban Utiliti",
+  "MWUsage": "Beban IT",
+  "PUE": "PUE",
+  "Compare": "Bandingkan",
+  "SiteComparison": "Perbandingan Tapak",
+  "SelectSite": "Pilih Tapak",
+  "AddtoCompare": "Tambah untuk Perbandingan",
+  "RemovefromCompare": "Buang dari Perbandingan",
+  "Humidity": "Kelembapan Luar",
+  "Temperature": "Suhu Luar",
+  "CurrentDCIE": "DCIE Semasa",
+  "CurrentPUE": "PUE Semasa",
+  "SelectaSite": "Pilih Tapak",
+  "Metrics": "Metrik",
+  "compareSiteDefaultMessage": "Pilih sekurang-kurangnya 2 tapak untuk membandingkan metrik"
+}

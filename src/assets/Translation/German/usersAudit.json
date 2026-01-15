@@ -1,0 +1,14 @@
+{
+  "userAuditLogs": "Benutzer-Audit-Protokolle",
+  "userID": "Benutzer-ID",
+  "userEmail": "Benutzer-E-Mail",
+  "fieldName": "Feldname",
+  "oldValue": "Alter Wert",
+  "newValue": "Neuer Wert",
+  "modifiedBy": "Geändert von",
+  "modifiedOn": "Geändert am",
+  "comments": "Kommentare",
+  "noauditlogsfound": "Keine Audit-Protokolle gefunden",
+  "Administration": "Verwaltung",
+  "audits": "Audits"
+}

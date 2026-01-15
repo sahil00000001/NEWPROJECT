@@ -1,0 +1,73 @@
+// EnvironmentReports.scss
+// Styles for Environment Reports page
+
+.environment-reports-page {
+  background-color: transparent;
+
+  .site-container {
+    background-color: transparent;
+    height: auto;
+  }
+
+  .MuiFormControl-root {
+    height: auto;
+    background-color: transparent;
+    background: transparent;
+
+    .MuiSelect-select,
+    .MuiOutlinedInput-input {
+      background-color: #fff;
+    }
+
+    .MuiInputLabel-root.Mui-focused {
+      color: #929292;
+    }
+
+    .MuiInputBase-root .MuiOutlinedInput-root .MuiInputBase-colorPrimary .Mui-focused {
+      .MuiOutlinedInput-notchedOutline {
+        border-color: #bdbdbd;
+      }
+    }
+  }
+
+  .MuiStack-root {
+    background-color: transparent;
+    background: transparent;
+  }
+
+  // Detailed Records heading style
+  .detailed-records-heading {
+    font-weight: 600;
+    color: #424242;
+  }
+
+  // Table header search bar styling
+  .table-header {
+    margin: 10px 0px -5px -5px;
+
+    .custom-search-bar {
+      .MuiOutlinedInput-root {
+        background-color: #fff;
+        border-radius: 8px;
+
+        &:hover {
+          .MuiOutlinedInput-notchedOutline {
+            border-color: #bdbdbd;
+          }
+        }
+
+
+      }
+    }
+  }
+}
+
+// Container styles for Environment Data View (scroll removed)
+.environment-data-container {
+  padding-right: 8px;
+
+  // Table section specific styles
+  .table-header {
+    margin: 10px 0px -5px -5px;
+  }
+}

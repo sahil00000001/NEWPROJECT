@@ -1,0 +1,19 @@
+{
+  "City": "城市",
+  "Map": "地图",
+  "MaxMW": "公用负载",
+  "MWUsage": "IT负载",
+  "PUE": "PUE",
+  "Compare": "比较",
+  "SiteComparison": "站点比较",
+  "SelectSite": "选择站点",
+  "AddtoCompare": "添加到比较",
+  "RemovefromCompare": "从比较中移除",
+  "Humidity": "外部湿度",
+  "Temperature": "外部温度",
+  "CurrentDCIE": "当前DCIE",
+  "CurrentPUE": "当前PUE",
+  "SelectaSite": "请选择一个站点",
+  "Metrics": "指标",
+  "compareSiteDefaultMessage": "请至少选择两个站点以比较指标"
+}

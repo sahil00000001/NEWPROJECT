@@ -1,0 +1,18 @@
+{
+  "incident_management": {
+    "title": "Gestion des Incidents",
+    "description": "Tout problème ayant eu un impact doit être signalé comme un incident"
+  },
+  "corrective": {
+    "title": "Maintenance Corrective",
+    "description": "Démarrage d'une Maintenance Corrective"
+  },
+  "monitoring_control": {
+    "title": "Surveillance et Contrôle",
+    "description": "Tout événement nécessitant un enregistrement doit être signalé via ce type de ticket"
+  },
+  "maintenance_management": {
+    "title": "Gestion de la Maintenance",
+    "description": "Démarrage d'une Gestion de la Maintenance"
+  }
+}

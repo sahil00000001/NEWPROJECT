@@ -1,0 +1,41 @@
+{
+ "Support" : "Support",
+  "India": "India",
+  "Ireland": "Ireland",
+  "Netherlands": "Netherlands",
+  "Singapore": "Singapore",
+  "United States": "United States",
+  "United Kingdom": "United Kingdom",
+
+    "Support_Descriptions": {
+    "P1": "Complete loss of YondrOne, Loss of CAFM workflows, No YondrOne users can login, and no workaround is possible",
+    "P2": "Major feature unavailable, significant user impact, workaround may exist",
+    "P3": "Minor feature issue, limited user impact, workaround available", 
+    "P4": "Enhancement request or minor issue, minimal user impact"
+  },
+
+  "YondrOne Support": "YondrOne Support",
+  "Significantissuewithwidespreadimpact?": "Significant issue with widespread impact?",
+  "Pleasecallthe": "Please call the",
+  "YondrServiceDesk": "Yondr Service Desk",
+  "24hoursadayx7daysaweek": "24 hours a day x 7 days a week",
+
+  "Support_Instructions" : {
+    "I1" : "To raise a support ticket for YondrOne with the lowest priority email",
+    "I2": "To raise a support ticket and manually assign the ticket support priority."
+  },
+
+  "YondrHelp": "YondrHelp",
+  "directly": "directly",
+   "EmailSupportTooltip": "Email",
+  
+
+  "CreateSupportTicket": "Create Support Ticket",
+  "YondrOneTicketPriorities": "YondrOne Ticket Priorities",
+  "Support_Titles": {
+    "P1": "Critical - System Down",
+    "P2": "High - Critical Feature Loss",
+    "P3": "Medium - Non-Critical Feature",
+    "P4": "Low - No Customer Impact"
+  }
+}

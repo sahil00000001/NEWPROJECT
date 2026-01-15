@@ -1,0 +1,40 @@
+{
+  "Support" : "支持",
+  "India": "印度",
+  "Ireland": "爱尔兰",
+  "Netherlands": "荷兰",
+  "Singapore": "新加坡",
+  "United States": "美国",
+  "United Kingdom": "英国",
+
+  "Support_Descriptions": {
+    "P1": "YondrOne 完全不可用, CAFM 工作流丢失，所有用户无法登录，且无任何可行的解决方案",
+    "P2": "YondrOne 的关键功能完全失效，且无任何可行的解决方案",
+    "P3": "非关键功能完全失效，服务仍可用，但已识别出非关键功能的问题",
+    "P4": "服务正常运行，但存在对客户无影响的问题"
+  },
+
+  "YondrOne Support": "YondrOne 支持",
+  "Significantissuewithwidespreadimpact?": "存在影响广泛的重大问题？",
+  "Pleasecallthe": "请致电",
+  "YondrServiceDesk": "Yondr 服务台",
+  "24hoursadayx7daysaweek": "全天候 24 小时，每周 7 天提供服务",
+  "YondrHelp": "YondrHelp",
+  "directly": "（请直接发送）",
+  "EmailSupportTooltip": "發送郵件至",
+
+  "CreateSupportTicket": "创建支持工单",
+  "YondrOneTicketPriorities": "YondrOne 工单优先级",
+  "Support_Titles": {
+    "P1": "严重 - 系统宕机",
+    "P2": "高 - 关键功能失效",
+    "P3": "中 - 非关键功能问题",
+    "P4": "低 - 无客户影响"
+  },
+
+  "Support_Instructions" : {
+    "I1" : "若需提交最低优先级的 YondrOne 支持工单，请发送电子邮件至",
+    "I2": "若需提交支持工单并手动分配优先级，请按需操作。"
+  }
+  
+}

@@ -1,0 +1,21 @@
+{
+  "TaskGroupTitle": "Task Group",
+  "CreateTaskGroup": "Create",
+  "MaintenanceGroup": "Maintenance Group",
+  "Description": "Description",
+  "Tasks": "Tasks",
+  "MaintenanceGroupPlaceholder": "Enter Maintenance Group Name..",
+  "MaintenanceGroupName": "Maintenance Group Name",
+  "GroupDescriptionPlaceholder": "Enter Group Description..",
+  "GroupDescription": "Group Description",
+  "MaintenanceTaskPlaceholder": "Enter Maintenance Task... ",
+  "MaintenanceTask": "Maintenance Task",
+  "EditTaskGroup": "Edit Task Group",
+  "AddTaskGroup": "Add Task Group",
+  "MaintenanceGroupNameRequired": "Maintenance Group Name is Required",
+  "GroupDescriptionRequired": "Group Description is Required",
+  "MaintenanceTaskRequired": "Maintenance Task is Required",
+  "TaskGroupDeleted": "Task Group deleted successfully",
+  "wrong": "Something Went Wrong, Try Again",
+  "assetType": "Asset Type"
+}

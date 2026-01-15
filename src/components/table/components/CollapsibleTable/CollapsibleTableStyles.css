@@ -1,0 +1,124 @@
+.tableContainer {
+  width: 100%;
+  height: calc(95vh - 300px);
+}
+
+.collapsibleTable {
+  border-collapse: separate;
+}
+
+.outerTableRow {
+  position: sticky;
+  top: 42px;
+  z-index: 2;
+  height: 42px !important;
+}
+
+.innerTableRow {
+  height: 42px !important;
+  background-color: #fff !important;
+}
+
+.innerTableRow .tableCell {
+  padding-left: 16px !important;
+}
+
+.innerTableLeftBorder::before {
+  border-right: 2px solid yellow !important;
+  border-left: 0px solid yellow !important;
+}
+
+.tableHeaderCell:first-child {
+  border-left: 1px solid #cccccc !important;
+}
+.tableHeaderCell:last-child {
+  border-right: 1px solid #cccccc !important;
+}
+.tableHeaderCell {
+  height: 42px;
+  padding: 0px 0px 0px 10px !important;
+  background: #dde6ed !important;
+  border-bottom: 1px solid #cccccc !important;
+  border-top: 1px solid #cccccc !important;
+  font-weight: bold !important;
+  font-size: 0.875rem !important;
+}
+
+.columnCell,
+.iconcontainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.iconcontainer {
+  flex-grow: 1;
+  justify-content: unset;
+}
+
+.sort-icon {
+  padding: 0px;
+}
+
+.columnCell:hover {
+  cursor: pointer;
+}
+
+.columnCell:hover .iconcontainer .sort-icon {
+  display: unset;
+  opacity: 0.5;
+}
+
+.tableCell {
+  padding: 0px 8px 0px 10px !important;
+  border-top: 1px solid #cccccc !important;
+  min-width: 0px !important;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.outerTableRow:first-child .tableCell {
+  border-top: 0px !important;
+}
+.outerTableRow:last-child .tableCell {
+  border-bottom: 1px solid #cccccc !important;
+}
+
+.text-ellipsis {
+  text-wrap: nowrap;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.tableCell:last-child,
+.ActionsColumn {
+  width: max-content;
+}
+
+.container {
+  overflow: scroll;
+}
+
+.column-separator-container {
+  padding: 0px 4px;
+}
+
+.column-separator {
+    width: 1.5px;
+    min-width: 2px;
+    height: 17px;
+    background-color: #9ca3af96;
+    cursor: col-resize;
+    user-select: none;
+    border-radius: 2px;
+}
+
+.column-separator-container:hover .column-separator{
+  width:3px;
+  background-color: #9ac0e3;
+  cursor: col-resize;
+}

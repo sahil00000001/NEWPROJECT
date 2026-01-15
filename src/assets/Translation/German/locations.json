@@ -1,0 +1,23 @@
+{
+  "locationDeleted": "Standort erfolgreich gelöscht",
+  "addNewLocation": "Neuen Standort hinzufügen",
+  "editLocation": "Standort bearbeiten",
+  "locationNameRequired": "Standortname ist erforderlich",
+  "locationName": "Standortname",
+  "description": "Beschreibung",
+  "locationNamePlaceholder": "Geben Sie hier den Standortnamen ein...",
+  "DescriptionPlaceholder": "Beschreibung hier eingeben...",
+  "locationCreated": "Der Standort wurde zur Anwendung hinzugefügt.",
+  "clientLocationAlias": "Kundenstandort-Alias",
+  "siteLocationAlias": "Standort-Alias",
+"siteLocationNamePlaceholder": "Geben Sie den Standort-Alias hier ein...",
+"clientLocationNamePlaceholder": "Geben Sie den Kundenstandort-Alias hier ein...",
+  "locationUpdated": "Die Standortdetails wurden erfolgreich aktualisiert.",
+  "siteLocationAliasPattern": "nur Bindestrich, Zeichen und Zahlen sind erlaubt",
+  "clientLocationAliasPattern": "nur Bindestrich, Zeichen und Zahlen sind erlaubt",
+  "locationNamePattern": "Der Standortname darf nur Buchstaben, Bindestriche und Zahlen enthalten.",
+  "locationMinCharacter": "Der Standortname muss mindestens 2 Zeichen lang sein.",
+  "locationMaxCaracter": "Der Standortname darf höchstens 50 Zeichen lang sein.",
+  "invalidInput": "Geben Sie gültige Eingaben ein",
+  "deleteContentForAssets":"Es können sich Vermögenswerte an diesem Standort befinden oder mit ihm verknüpft sein. Sind Sie sicher, dass Sie löschen möchten "
+}

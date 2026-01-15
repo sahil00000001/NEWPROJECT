@@ -1,0 +1,13 @@
+{
+    "home": "Home",
+    "tickets": "Tickets",
+    "name" : "Name" ,
+    "ticketsSLA": "Tickets SLA",
+    "slas": "SLAs",
+    "owner": "Owner",
+    "riskBased": "Risk Based",
+    "status": "Status",
+    "SlasDeleted": "SLAs deleted successfully"
+
+    
+}

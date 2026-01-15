@@ -1,0 +1,9 @@
+variables:
+  environment: 'uat'
+  applicationName: 'y1-ca-glo-uat-ui'
+  repository: 'y1.img.ui.uat'
+  dockerfilePath: 'Dockerfile'
+  azureSubscription: 'YondrOne-Global-Dev'
+  azureContainerRegistry: 'Yondr-ACR-SC'
+  resourceGroup: 'YondrOne-Global-Dev'
+  acrurl: 'yondroneglo.azurecr.io'

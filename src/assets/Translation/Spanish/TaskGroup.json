@@ -1,0 +1,21 @@
+{
+  "TaskGroupTitle": "Grupo de Tareas",
+  "CreateTaskGroup": "Crear",
+  "MaintenanceGroup": "Grupo de Mantenimiento",
+  "Description": "Descripción",
+  "Tasks": "Tareas",
+  "MaintenanceGroupPlaceholder": "Introduzca el nombre del grupo de mantenimiento...",
+  "MaintenanceGroupName": "Nombre del Grupo de Mantenimiento",
+  "GroupDescriptionPlaceholder": "Introduzca la descripción del grupo...",
+  "GroupDescription": "Descripción del Grupo",
+  "MaintenanceTaskPlaceholder": "Introduzca una tarea de mantenimiento...",
+  "MaintenanceTask": "Tarea de Mantenimiento",
+  "EditTaskGroup": "Editar Grupo de Tareas",
+  "AddTaskGroup": "Agregar Grupo de Tareas",
+  "MaintenanceGroupNameRequired": "El nombre del grupo de mantenimiento es obligatorio",
+  "GroupDescriptionRequired": "La descripción del grupo es obligatoria",
+  "MaintenanceTaskRequired": "La tarea de mantenimiento es obligatoria",
+  "TaskGroupDeleted": "Grupo de tareas eliminado con éxito",
+  "wrong": "Algo salió mal, inténtalo de nuevo",
+  "assetType": "Tipo de activo"
+}

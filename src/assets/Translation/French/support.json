@@ -1,0 +1,40 @@
+{
+  "Support": "Support",
+  "India": "Inde",
+  "Ireland": "Irlande",
+  "Netherlands": "Pays-Bas",
+  "Singapore": "Singapour",
+  "United States": "États-Unis",
+  "United Kingdom": "Royaume-Uni",
+
+  "Support_Descriptions": {
+    "P1": "Perte complète de YondrOne, perte des flux de travail CAFM, aucun utilisateur YondrOne ne peut se connecter et aucune solution de contournement n'est possible",
+    "P2": "Fonctionnalité majeure indisponible, impact utilisateur significatif, une solution de contournement peut exister",
+    "P3": "Problème de fonctionnalité mineur, impact utilisateur limité, solution de contournement disponible",
+    "P4": "Demande d'amélioration ou problème mineur, impact utilisateur minimal"
+  },
+
+  "YondrOne Support": "Support YondrOne",
+  "Significantissuewithwidespreadimpact?": "Problème important avec impact généralisé ?",
+  "Pleasecallthe": "Veuillez appeler le",
+  "YondrServiceDesk": "Service d'Assistance Yondr",
+  "24hoursadayx7daysaweek": "24 heures sur 24, 7 jours sur 7",
+
+  "Support_Instructions": {
+    "I1": "Pour créer un ticket d'assistance pour YondrOne avec la priorité la plus basse, envoyez un e-mail à",
+    "I2": "Pour créer un ticket d'assistance et attribuer manuellement la priorité du ticket."
+  },
+
+  "YondrHelp": "YondrHelp",
+  "directly": "directement",
+  "EmailSupportTooltip": "E-mail",
+
+  "CreateSupportTicket": "Créer un Ticket d'Assistance",
+  "YondrOneTicketPriorities": "Priorités des Tickets YondrOne",
+  "Support_Titles": {
+    "P1": "Critique - Système Hors Service",
+    "P2": "Élevé - Perte de Fonctionnalité Critique",
+    "P3": "Moyen - Fonctionnalité Non Critique",
+    "P4": "Faible - Aucun Impact Client"
+  }
+}

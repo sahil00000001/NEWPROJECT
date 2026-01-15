@@ -1,0 +1,17 @@
+.group-header {
+    background-color: #dde6ed !important;
+    font-weight: bold;
+    font-style: italic;
+    padding: 0px 10px !important;
+}
+
+.show{
+    --hgt: 52px;
+    padding: 0px 10px !important;
+    overflow: hidden !important;
+    height: var(--hgt);
+    transition: height 8s ease-out !important;
+}
+.group-cell {
+    font-style: italic;
+}

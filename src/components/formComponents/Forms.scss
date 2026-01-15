@@ -1,0 +1,56 @@
+.clear-option {
+    padding-top: 3px;
+    letter-spacing: 1px;
+}
+
+.MuiMenu-list {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.p-1 {
+    padding: 0px 20px;
+    color: gray;
+}
+
+.MuiAutocomplete-root {
+    width: 100% !important;
+}
+
+.MuiListItem-padding div span {
+    font-size: 14px;
+}
+
+.customgap {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+}
+
+@media (min-width: 375px) and (max-width: 667px) {
+    .customgap {
+        gap: 2px !important;
+    }
+
+    .nodata {
+        font-size: 12px;
+    }
+
+    .item-container1 {
+        margin-left: -7px;
+        margin-right: 6px;
+    }
+
+    .item-container2 {
+        margin-left: 7px;
+        margin-right: -6px;
+    }
+}
+.cursor-pointer{
+    cursor: pointer;
+} 
+.color-orange{
+    color: #FA4616;
+}
+

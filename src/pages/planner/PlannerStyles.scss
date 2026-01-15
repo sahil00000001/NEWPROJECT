@@ -1,0 +1,1474 @@
+@use "sass:color";
+@use './colors' as *; // Add 'as *'
+
+.planner-header {
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.planner-header-container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: "0px";
+  padding-bottom: "0px";
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+
+.planner-controls {
+  padding: 1rem;
+
+  .button-controls {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+
+    button {
+      min-width: 120px;
+      text-transform: none;
+    }
+
+    .excel-button {
+      background-color: $EXCEL_BUTTON_BG;
+      color: $PRIMARY_TEXT;
+      border-color: $EXCEL_BUTTON_BG;
+
+      &:hover {
+        background-color: color.adjust($EXCEL_BUTTON_BG, $lightness: -10%);
+      }
+    }
+
+    .clean-button {
+      background-color: $CLEAN_BUTTON_BG;
+
+      &:hover {
+        background-color: color.adjust($CLEAN_BUTTON_BG, $lightness: -5%);
+      }
+    }
+
+    .plan-ahead-button {
+      background-color: $PLAN_AHEAD_BUTTON_BG;
+      color: $PLAN_AHEAD_TEXT;
+
+      &:hover {
+        background-color: color.adjust($PLAN_AHEAD_BUTTON_BG, $lightness: -10%);
+      }
+    }
+
+    .reset-button {
+      background-color: $RESET_BUTTON_BG;
+
+      &:hover {
+        background-color: color.adjust($RESET_BUTTON_BG, $lightness: -10%);
+      }
+    }
+
+    .generate-button {
+      background-color: $GENERATE_BUTTON_BG;
+
+      &:hover {
+        background-color: color.adjust($GENERATE_BUTTON_BG, $lightness: -10%);
+      }
+    }
+
+    .update-button {
+      background-color: $UPDATE_BUTTON_BG;
+
+      &:hover {
+        background-color: color.adjust($UPDATE_BUTTON_BG, $lightness: -10%);
+      }
+
+      &:disabled {
+        background-color: $INACTIVE_BG;
+        color: $INACTIVE_TEXT;
+      }
+    }
+  }
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  margin-left: auto;
+  justify-content: flex-end;
+
+  &-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &-color {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 0.125rem;
+
+    &-generated {
+      background-color: $GENERATED_COLOR;
+    }
+
+    &-planned {
+      background-color: $PLANNED_COLOR;
+    }
+
+    &-approved {
+      background-color: $APPROVED_COLOR;
+    }
+
+    &-forecast {
+      background-color: $FORECAST_COLOR;
+    }
+
+    &-conflict {
+      background-color: $CONFLICT_COLOR;
+    }
+  }
+}
+
+.gantt {
+  &_container {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  &_hor_scroll {
+    height: 20px !important;
+    background-color: $GRID_SCROLLBAR;
+  }
+
+  &_ver_scroll {
+    width: 20px !important;
+    background-color: $GRID_SCROLLBAR;
+  }
+
+  &_grid_scale,
+  &_task_scale {
+    background-color: $GRID_HEADER;
+  }
+
+  &_resizer {
+    background-color: $BORDER_COLOR;
+    cursor: col-resize;
+    width: 1px;
+
+    &:hover {
+      background-color: $ACTIVE_BORDER;
+    }
+  }
+
+  &_task_content {
+    font-size: 11px;
+  }
+
+  &_task_line {
+    border-width: 1px !important;
+    border-style: solid;
+
+    &.split-task .sub-task {
+      border-width: 1px !important;
+      border-style: solid;
+    }
+
+    &.status_generated {
+      background-color: $GENERATED_COLOR;
+      border-color: $GENERATED_COLOR;
+    }
+
+    &.status_planned {
+      background-color: $PLANNED_COLOR;
+      border-color: $PLANNED_BORDER_COLOR !important;
+    }
+
+    &.status_approved {
+      background-color: $APPROVED_COLOR;
+      border-color: $APPROVED_COLOR;
+    }
+
+    &.status_forecast {
+      background-color: $FORECAST_COLOR;
+      border-color: $FORECAST_COLOR;
+    }
+
+    &.status_conflict {
+      background-color: $CONFLICT_COLOR;
+      border-color: $CONFLICT_BORDER_COLOR;
+    }
+
+    &.status_cancelled {
+      background-color: $CANCELLED_COLOR;
+      border-color: $CANCELLED_BORDER_COLOR;
+    }
+  }
+}
+
+.gantt_row.gantt_selected div,
+.gantt_row.gantt_selected {
+  background-color: #ececec !important;
+  border-left-color: #ececec !important;
+  border-right-color: #ececec !important;
+}
+
+.gantt_task_row.gantt_selected div {
+  background-color: #ececec;
+  border-left-color: #ececec;
+  border-right-color: #ececec;
+}
+
+.gantt_task_line.frequency_1D {
+  z-index: 1;
+}
+
+.gantt_task_line.frequency_1W {
+  z-index: 7;
+}
+
+.gantt_task_line.frequency_2W {
+  z-index: 8;
+}
+
+.gantt_task_line.frequency_1M {
+  z-index: 11;
+}
+
+.gantt_task_line.frequency_2M {
+  z-index: 12;
+}
+
+.gantt_task_line.frequency_3M {
+  z-index: 13;
+}
+
+.gantt_task_line.frequency_4M {
+  z-index: 14;
+}
+
+.gantt_task_line.frequency_5M {
+  z-index: 15;
+}
+
+.gantt_task_line.frequency_6M {
+  z-index: 16;
+}
+
+.gantt_task_line.frequency_1Y {
+  z-index: 20;
+}
+
+.gantt_task_line.frequency_2Y {
+  z-index: 21;
+}
+
+.gantt_task_line.frequency_3Y {
+  z-index: 22;
+}
+
+.gantt_task_line.frequency_4Y {
+  z-index: 23;
+}
+
+.gantt_task_line.frequency_5Y {
+  z-index: 24;
+}
+
+.gantt_task_line.frequency_6Y {
+  z-index: 25;
+}
+
+.gantt_task_line.frequency_7Y {
+  z-index: 26;
+}
+
+.gantt_task_line.frequency_8Y {
+  z-index: 27;
+}
+
+.gantt_task_line.frequency_9Y {
+  z-index: 28;
+}
+
+.gantt_task_line.frequency_10Y {
+  z-index: 29;
+}
+
+.gantt_task_line.frequency_11Y {
+  z-index: 30;
+}
+
+.gantt_task_line.frequency_12Y {
+  z-index: 31;
+}
+
+.gantt_task_line.frequency_13Y {
+  z-index: 32;
+}
+
+.gantt_task_line.frequency_14Y {
+  z-index: 33;
+}
+
+.gantt_task_line.frequency_15Y {
+  z-index: 34;
+}
+
+.task_being_dragged {
+  z-index: 49 !important;
+}
+
+.firstDayOfMonth {
+  height: calc(100% + 1px);
+  z-index: 2;
+  border-left: 2px solid #7c4dff;
+  background: #f0ebf7;
+}
+
+.split-task {
+  background-color: transparent;
+  border: none;
+
+  .gantt_task_content {
+    display: none;
+  }
+
+  .sub-task {
+    position: absolute;
+    height: 100%;
+    border-radius: 3px;
+  }
+}
+
+.custom-timeline-cell {
+  font-size: 12px;
+  text-align: center;
+}
+
+.info-icon {
+  color: $LIGHT_TEXT;
+  margin: auto;
+  background-color: $RESET_BUTTON_BG;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.infoPaper {
+  position: fixed;
+  z-index: 999;
+  top: 0px;
+  left: 0px;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #57555571;
+}
+
+.gantt_task_line.status_generated {
+  background-color: var(--color-generated, $GENERATED_COLOR);
+  border-color: var(--color-generated, $GENERATED_COLOR);
+}
+
+.gantt_task_line.status_planned {
+  background-color: var(--color-generated, $PLANNED_COLOR);
+  border-color: var(--color-generated, $PLANNED_COLOR);
+}
+
+/* Expand/Collapse and View Toggle Styles */
+.expand-collapse-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1px 16px;
+  border-bottom: 1px solid $GRID_LINE;
+}
+
+.view-toggle-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.expand-collapse-button {
+  min-width: 135px !important;
+  text-transform: none !important;
+  background-color: $LIGHT_TEXT;
+  border-color: $COLLAPSED_BG !important;
+  color: $COLLAPSED_BG !important;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #f0f0f0;
+    border-color: $ACTIVE_BORDER;
+  }
+}
+
+.view-toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  .view-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: $PRIMARY_TEXT;
+  }
+
+  .MuiButtonGroup-root {
+    .MuiButton-root {
+      min-width: 75px;
+      text-transform: none;
+
+      &.active-view {
+        background-color: $UPDATE_BUTTON_BG;
+        color: $LIGHT_TEXT;
+
+        &:hover {
+          background-color: color.adjust($UPDATE_BUTTON_BG, $lightness: -10%);
+        }
+      }
+    }
+  }
+}
+
+/* Fix for date headers - ensure horizontal display */
+.gantt_scale_cell {
+  transform: none !important;
+  font-size: 12px;
+}
+
+/* Make sure any transformed elements inside scale cells are fixed */
+.gantt_scale_cell span,
+.gantt_scale_cell div {
+  transform: none !important;
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  left: 0 !important;
+}
+
+/* Ensure proper display for horizontal date scales */
+.horizontal-date-scale {
+  font-size: 12px !important;
+  text-align: center !important;
+  padding: 2px !important;
+}
+
+/* Set correct height for scale lines */
+.gantt_scale_line {
+  height: 25px !important;
+  font-weight: bold;
+}
+
+/* Make sure all the scale lines have proper heights */
+.gantt_scale_line:nth-child(1),
+.gantt_scale_line:nth-child(2) {
+  height: 25px !important;
+}
+
+/* Additional fixes for scale cell alignment */
+.gantt_scale_cell {
+  line-height: 1.2 !important;
+  vertical-align: middle !important;
+  padding-top: 4px !important;
+}
+
+/* Fix for month view day numbers */
+.gantt_scale_cell[data-column-index] {
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Make sure all transformations are removed */
+.gantt_scale_cell span,
+.gantt_scale_cell div,
+.gantt_scale_cell * {
+  transform: none !important;
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+}
+
+/* Styles for custom toggle button */
+.planned-tasks-toggle-wrapper {
+  display: flex;
+  align-items: center;
+  margin-right: 16px;
+}
+
+.gantt_task_line.gantt_project {
+  background-color: transparent;
+  border: none;
+}
+
+.planned-tasks-toggle-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: $PRIMARY_TEXT;
+  margin-right: 8px;
+}
+
+.planned-tasks-toggle-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  width: 44px;
+  border-radius: 999px;
+  transition: background-color 0.3s;
+  outline: none;
+  border: none;
+  padding: 0;
+
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+  }
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &.on {
+    background-color: $UPDATE_BUTTON_BG;
+  }
+
+  &.off {
+    background-color: $TOGGLE_BORDER;
+  }
+}
+
+.planned-tasks-toggle-knob {
+  display: inline-block;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background-color: $LIGHT_TEXT;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+  position: absolute;
+
+  .on & {
+    transform: translateX(20px);
+  }
+
+  .off & {
+    transform: translateX(4px);
+  }
+}
+
+.gantt_cal_light {
+  z-index: 1000;
+
+  .gantt_cal_larea {
+    overflow: visible;
+  }
+
+  .gantt_section_time {
+    height: auto !important;
+    text-align: left;
+
+    select,
+    input,
+    button {
+      display: inline-block;
+      vertical-align: middle;
+    }
+  }
+}
+
+.gantt_cal_light .gantt_cal_lsection {
+  width: 120px;
+  text-align: right;
+  padding-right: 10px;
+}
+
+.gantt_cal_light {
+  z-index: 10000 !important;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3) !important;
+}
+
+.gantt_cal_ltext input.gantt_calendar_value {
+  width: 140px !important;
+  padding: 5px 8px !important;
+  border: 1px solid $BORDER_COLOR !important;
+  border-radius: 4px !important;
+  text-align: center !important;
+  font-size: 14px !important;
+  height: 30px !important;
+}
+
+.gantt_cal_light {
+  z-index: 10000 !important;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3) !important;
+}
+
+.gantt_cal_larea {
+  overflow: visible !important;
+}
+
+.gantt_cal_lsection {
+  width: 120px !important;
+  text-align: right !important;
+  padding-right: 10px !important;
+  font-weight: bold !important;
+}
+
+.gantt_section_time {
+  height: auto !important;
+  padding: 5px !important;
+}
+
+.gantt_cal_ltext {
+  padding: 5px !important;
+}
+
+.gantt_cal_light select,
+.gantt_cal_light input {
+  display: inline-block !important;
+  padding: 2px 4px !important;
+  border: 1px solid $BORDER_COLOR !important;
+}
+
+.gantt_section_time input {
+  width: 80px !important;
+  text-align: center !important;
+}
+
+.gantt_section_time label {
+  display: inline-block !important;
+  font-weight: bold !important;
+  width: 100px !important;
+  margin-right: 5px !important;
+}
+
+.gantt_section_time label:first-of-type::after {
+  content: "Planned Start";
+}
+
+.gantt_section_time label:nth-of-type(2)::after {
+  content: "Planned End";
+}
+
+.gantt_section_time label span {
+  display: none !important;
+}
+
+.gantt_btn_set.gantt_right_btn_set {
+  display: flex;
+  margin-left: auto;
+}
+
+.gantt_btn_set.gantt_right_btn_set .gantt_btn_grid {
+  margin-left: 10px;
+}
+
+.gantt_btn_set.gantt_right_btn_set .gantt_save_btn_set {
+  margin-right: 10px;
+}
+
+/* Styles for current date highlighting */
+.current-date-highlight,
+.fortyfifth-day-highlight {
+  position: relative;
+  pointer-events: none;
+}
+
+/* Add border to clearly mark the current date column */
+.current-date-highlight::after,
+.fortyfifth-day-highlight::after {
+  content: "";
+  position: absolute;
+  height: calc(100% + 1px);
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-left: 2px solid $BLACK !important;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Styles for 45-day period highlighting */
+.fortyfive-day-highlight {
+  background-color: $FORTYFIVE_DAY;
+  position: relative;
+  z-index: 0;
+}
+
+.fortyfifth-day-highlight::after {
+  border-right: 2px solid $BLACK !important;
+  border-left: 0px solid $BLACK !important;
+}
+
+/* Make sure the current date is visible in all views */
+.gantt_task_scale .current-date-highlight {
+  font-weight: bold;
+  color: $PRIMARY_TEXT;
+}
+
+/* Add a small indicator for today in the date cell */
+.gantt_task_scale .current-date-highlight::after {
+  content: "•";
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1;
+  margin-left: 2px;
+  color: $RED_DARK;
+}
+
+.gantt_task_cell.current-date-highlight {
+  pointer-events: auto;
+  /* Re-enable clicks for task cells specifically */
+}
+
+/* Hide link points and connections */
+.gantt_task_link .gantt_link_point {
+  display: none !important;
+}
+
+.gantt_task_link .gantt_link_control {
+  display: none !important;
+}
+
+.hidden_link {
+  display: none !important;
+}
+
+/* Hide any elements related to link creation */
+.gantt_link_arrow,
+.gantt_link_arrow_right,
+.gantt_link_direction {
+  display: none !important;
+}
+
+/* Disable the cursor change when hovering over the ends of tasks */
+.gantt_task_line:hover {
+  cursor: default !important;
+}
+
+/* Style for tasks that are overlapping during drag */
+.gantt_task_line.task_overlap {
+  box-shadow: 0 0 10px 3px rgba(255, 0, 0, 0.8) !important;
+  border: 3px solid $RESET_BUTTON_BG !important;
+  background-color: rgba(255, 150, 150, 0.9) !important;
+  opacity: 0.9 !important;
+  z-index: 999 !important;
+  transform: scale(1.03);
+  transition: all 0.2s ease;
+}
+
+/* Add a more visible no-entry icon for tasks that are overlapping */
+.gantt_task_line.task_overlap::before {
+  content: "⛔";
+  position: absolute;
+  right: -8px;
+  top: -10px;
+  font-size: 20px;
+  color: $RESET_BUTTON_BG;
+  background-color: $LIGHT_TEXT;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.7);
+  animation: pulse 1s infinite alternate;
+  z-index: 1000;
+}
+
+/* Pulsing animation for the no-entry icon */
+@keyframes pulse {
+  from {
+    transform: scale(1);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.7);
+  }
+
+  to {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+  }
+}
+
+.gantt_cal_light textarea {
+  overflow-y: hidden !important;
+  /* Hide vertical scrollbar */
+}
+
+/* Left side headers (grid) - set to WHITE */
+.gantt_grid_scale {
+  display: flex;
+  min-width: inherit;
+  background-color: $GRID_HEADER !important;
+}
+
+.gantt_last_cell {
+  flex-grow: 1 !important;
+  flex-shrink: 1 !important;
+}
+
+
+.text-ellipsis {
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.gantt_grid_head_cell {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  color: $PRIMARY_TEXT;
+  // border: 0.5px solid $SEPARATOR;
+  // border-bottom: 1px solid $GRID_LINE;
+  font-weight: 600 !important;
+}
+
+/* Right side headers (timeline) - keep as GRID_HEADER color */
+.gantt_task_scale {
+  background-color: $GRID_HEADER;
+}
+
+.gantt_scale_line:nth-child(1) .gantt_scale_cell {
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #EFF6FF;
+  border-bottom: 0.5px solid $GRID_LINE;
+  border-right-width: 1px;
+  border-left: 1px solid #e0e0e0;
+  border-right: 1px solid #e0e0e0;
+  color: $PRIMARY_TEXT;
+}
+
+.gantt_scale_line:nth-child(2) .gantt_scale_cell {
+  font-size: 14px;
+  font-weight: 500;
+  font-weight: normal;
+  color: $PRIMARY_TEXT;
+}
+
+.gantt_scale_line:nth-child(3) {
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 1px solid $GRID_LINE;
+  font-weight: normal;
+  background-color: $GRID_DATE_HEADER;
+  color: $SECONDARY_TEXT;
+}
+
+/* Updated CSS to properly highlight parent rows */
+
+/* Hide Asset Type tasks in chart area */
+.gantt_task_line[task_id^="type_"] {
+  display: none !important;
+}
+
+/* Ensure Asset Type rows remain visible in the grid */
+.gantt_row[task_id^="type_"] {
+  display: table-row !important;
+}
+
+.gantt_task_row [task_id^="type_"],
+[class*="gantt_task"][task_id^="type_"] {
+  position: relative;
+  background-color: $TASK_PARENT_BG;
+  z-index: 1 !important;
+}
+
+.gantt_task_row[task_id^="type_"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: $TASK_PARENT_BG;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.weekend {
+  background-color: $WEEKEND_BG;
+}
+
+.freeze-date-highlight {
+  background-color: $FREEZE_DATE;
+  height: calc(100% + 1px);
+  position: relative;
+  z-index: 0;
+}
+
+.freeze-date-char {
+  font-size: 12px;
+  font-weight: 500;
+  color: grey;
+  background-color: transparent;
+  text-shadow: 0px 0px 2px white;
+  z-index: 10;
+  text-align: center;
+}
+
+.chip {
+  border-radius: 20px;
+  padding: 0px 7px;
+  font-size: 9px;
+  line-height: 18px;
+  display: inline-block;
+  text-align: center;
+}
+
+.assetName-chip {
+  border-radius: 5px;
+  padding: 4px 10px;
+  font-size: 12px;
+  line-height: 18px;
+  display: inline-block;
+  text-align: center;
+  border-left: 3px solid;
+}
+
+.asset-chip {
+  color: #2e7d32;
+  background-color: #e8f5e9;
+  border-left-color: #4caf50;
+}
+
+.assetGroup-chip {
+  color: #1565c0;
+  background-color: #e3f2fd;
+  border-left-color: #2196f3;
+}
+
+.vendor-chip {
+  color: #006459;
+  background-color: #b3e9e3;
+}
+
+.inhouse-chip {
+  color: #B83E16;
+  background-color: #ffd4c6;
+}
+
+.statutory-chip {
+  color: #d32f2f;
+  background-color: #ffcfcf;
+}
+
+.nonStatutory-chip {
+  color: #006459;
+  background-color: #d0ebd1;
+}
+
+.critical-chip {
+  color: #d32f2f;
+  background-color: #ffcfcf;
+}
+
+.nonCritical-chip {
+  color: #006459;
+  ;
+  background-color: #d0ebd1;
+}
+
+.repeat-settings {
+  margin: 10px 0 !important;
+}
+
+.gantt_row.gantt_row_parent,
+.gantt_grid_data .gantt_row[task_id^="type_"],
+div.gantt_grid_data div.gantt_row[parent="0"],
+.gantt_grid_data .gantt_row:hover,
+.gantt_grid_data .gantt_row.odd:hover {
+  background-color: $TASK_PARENT_BG;
+}
+
+.gantt_row_task>.gantt_cell:not(.gantt_cell_tree) {
+  display: none;
+}
+
+/* Child rows */
+.gantt_grid_data .gantt_row:not(.gantt_row_parent):not([task_id^="type_"]):not([parent="0"]),
+.gantt_grid_data .gantt_row:not(.gantt_row_parent):not([task_id^="type_"]):not([parent="0"]) .gantt_cell,
+.gantt_task_row:not(.gantt_row_parent):not([task_id^="type_"]):not([parent="0"]),
+.gantt_data_area .gantt_task_row[parent]:not([parent="0"]):not([task_id^="type_"]) {
+  background-color: $TASK_CHILDREN_BG;
+}
+
+/* Timeline cells for parent tasks */
+.gantt_task_row.gantt_row_parent,
+.gantt_task_row[task_id^="type_"] {
+  background-color: $TASK_PARENT_BG;
+}
+
+/* Remove the old pseudo-element styling */
+.gantt_task_row[task_id^="type_"]::before {
+  display: none !important;
+}
+
+/* Horizontal borders - choose one most effective approach */
+.gantt_grid_data .gantt_row {
+  border-bottom: 1px solid $HORIZONTAL_BORDERS !important;
+  position: relative;
+}
+
+/* Top border for first row */
+.gantt_grid_data .gantt_row:first-child {
+  border-top: 1px solid $HORIZONTAL_BORDERS !important;
+}
+
+/* Header border */
+.gantt_grid_scale,
+div.gantt_grid div.gantt_grid_scale,
+.gantt_container .gantt_grid .gantt_grid_scale {
+  border-bottom: 1px solid $HEADER_BORDER !important;
+}
+
+/* Grid container border */
+.gantt_grid {
+  border-right: 1px solid $HORIZONTAL_BORDERS !important;
+  width: 100% !important;
+}
+
+/* Rendering optimizations */
+.gantt_row,
+.gantt_cell {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Chip styling fixes */
+.gantt_cell .chip {
+  position: relative !important;
+  z-index: 5 !important;
+}
+
+.gantt_tree_icon.gantt_blank,
+.gantt_tree_indent {
+  flex-shrink: 1;
+}
+
+.gantt-cell-with-tree {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.gantt_tree_content {
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+/* Layout fixes */
+.gantt_layout_cell.gantt_layout_root .gantt_layout_cell.gantt_layout {
+  overflow: visible !important;
+}
+
+.gantt_grid,
+.gantt_grid_data,
+.gantt_row {
+  min-width: 100% !important;
+}
+
+.freq {
+  transform: scaleX(0.997) !important;
+  transform-origin: left center;
+}
+
+.freq-1D {
+  transform: scaleX(0.900) !important;
+  transform-origin: left center;
+}
+
+.gantt_grid {
+  background-color: $GRID_HEADER !important;
+}
+
+.today-marker {
+  background-color: black;
+  width: 2px;
+  z-index: 10;
+  opacity: 0.8;
+}
+
+.today-line {
+  pointer-events: none;
+}
+
+.gantt_task_line.task_being_dragged {
+  z-index: 50;
+  // opacity: 0.7;
+}
+
+.gantt_tooltip {
+  border: 0px solid transparent;
+  border-radius: 30px;
+  margin: 0px;
+  padding: 0px 0px 0px 0px;
+  background-color: transparent;
+  gap: 0px;
+  visibility: hidden;
+  pointer-events: all;
+  max-width: 230px;
+  white-space: unset;
+  display: none;
+}
+
+.display-flex {
+  display: flex;
+}
+
+.tooltip-arrow-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  visibility: visible;
+}
+
+.tooltip-arrow-container:has(.tooltip-arrow-top) {
+  order: 1;
+}
+
+.tooltip-arrow-container:has(.tooltip-arrow-bottom) {
+  order: 3;
+}
+
+.tooltip-arrow {
+  position: relative;
+  visibility: visible;
+  width: 0;
+  height: 0;
+  z-index: 1;
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+}
+
+.tooltip-arrow-top {
+  border-bottom: 8px solid white;
+  border-top: 0px solid white;
+}
+
+.tooltip-arrow-left {
+  left: 15px;
+}
+
+.tooltip-arrow-right {
+  left: calc(100% - 35px);
+}
+
+.tooltip-arrow-bottom {
+  border-top: 8px solid white;
+  border-bottom: 0px solid white;
+}
+
+.task-card {
+  order: 2;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0px 0px 6px 5px rgba(0, 0, 0, 0.1);
+  padding: 6px 10px;
+  max-width: 250px;
+  position: relative;
+  visibility: visible;
+  overflow-wrap: break-word;
+}
+
+.task-header {
+  gap: 2px;
+  margin-bottom: 3px;
+}
+
+.task-id-true {
+  color: #ff6b4a;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.task-id-false {
+  display: none;
+}
+
+.task-title {
+  color: #333;
+  font-size: 14px;
+  font-weight: bold;
+  flex: 1;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 2px;
+}
+
+.status-label {
+  color: #666;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.status-badge {
+  background: #28a745;
+  color: white;
+  padding: 0px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.status_planned {
+  background-color: var(--color-generated, $PLANNED_COLOR);
+}
+
+.status_generated {
+  background-color: var(--color-generated, $GENERATED_COLOR);
+}
+
+.status_conflict {
+  background-color: $CONFLICT_COLOR;
+}
+
+.status_approved {
+  background-color: $APPROVED_COLOR;
+}
+
+.status_forecast {
+  background-color: $FORECAST_COLOR;
+}
+
+.status_cancelled {
+  background-color: $CANCELLED_COLOR;
+}
+
+.info-row,
+.info-row-true {
+  display: flex;
+  gap: 5px;
+}
+
+.info-row-false {
+  display: none;
+}
+
+.info-label {
+  color: #666;
+  // color: white;
+  font-size: 12px;
+}
+
+.info-value {
+  color: #333;
+  // color: beige;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.assetName {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  height: 100%;
+}
+
+.redirectIcon {
+  display: flex;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+/* Main Card Styles */
+.overlap-task-card {
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  padding: 8px;
+  width: 250px;
+  visibility: visible;
+}
+
+/* Header Styles */
+.task-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.task-card__title-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.task-card__title {
+  color: #333;
+  font-weight: bold;
+  margin: 0;
+  font-size: 14px;
+  // width: 110px;
+  overflow-wrap: anywhere;
+}
+
+.task-card__badge {
+  background-color: #fed7aa;
+  color: #ea580c;
+  font-size: 10px;
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+
+.task-card__task-count {
+  color: #3b82f6;
+  font-size: 12px;
+  font-weight: 500;
+  width: 60px;
+  margin-left: 4px;
+}
+
+/* Scrollable Container Styles */
+.task-card__scroll-container {
+  max-height: 190px;
+  overflow-y: auto;
+  padding-right: 6px;
+  margin-right: -6px;
+}
+
+.task-card__task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Task Chip Styles */
+.task-chip {
+  width: 100%;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 5px 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.task-chip:hover {
+  background-color: #f3f4f6;
+}
+
+.task-chip__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.task-chip__name {
+  color: #374151;
+  font-weight: 500;
+  font-size: 13px;
+  margin: 0;
+}
+
+.task-chip__status-badge {
+  background-color: #dcfce7;
+  color: #166534;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.task-chip__date-container {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+  color: #6b7280;
+  margin-top: 3px;
+}
+
+.task-chip__calendar-icon {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
+}
+
+.task-chip__dash {
+  margin: 0 8px;
+}
+
+/* Footer Styles */
+.task-card__footer {
+  margin-top: 3px;
+  padding-top: 3px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.task-card__duration-container {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.task-card__clock-icon {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+}
+
+.task-card__duration-label {
+  font-weight: 500;
+}
+
+
+.overlappedTasks .overlappingTasksVisualizer {
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  background-color: yellow;
+  border-radius: 2px 2px 5px 5px
+}
+
+.overlappedTasks.unSyncedTasks .overlappingTasksVisualizer {
+  background-color: rgb(248, 156, 113);
+}
+
+.overlappedTasks.syncedTasks .overlappingTasksVisualizer {
+  background-color: yellow;
+}
+
+.planner-grid-col-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-for-col {
+  position: relative;
+  top: 4px;
+  cursor: pointer;
+}
+
+.gantt_forecastDates_highlight {
+  background-color: yellow !important;
+  border-left-color: yellow !important;
+  border-right-color: yellow !important;
+  opacity: 0.3;
+}
+.gantt_forecastDates_highlight_start {
+  border-left: 4px solid red !important;
+  border-radius: 5px 0px 0px 5px;
+}
+.gantt_forecastDates_highlight_end {
+  border-right: 4px solid red !important;
+  border-radius: 0px 5px 5px 0px;
+}

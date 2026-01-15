@@ -1,0 +1,129 @@
+variables:
+  - name: ApplicationName
+    value: yondrone-ui
+  - name: VMEnvironment
+    value: yo-lin-devin-core-1
+  - name: targetDir
+    value: /opt/yondr_ui/app
+  - name: targetFolder
+    value: dist
+  - name: BuildNumber
+    value: $(Build.BuildNumber)
+  - ${{ if eq(variables['Build.SourceBranch'], 'refs/heads/development') }}:
+    - name: PackageName
+      value: y1-dev-env
+    - group: y1-dev-env
+  - ${{ if eq(variables['Build.SourceBranch'], 'refs/heads/uat') }}:
+    - name: PackageName
+      value: y1-uat-env
+    - group: y1-uat-env
+
+trigger:
+    none
+
+    
+stages:
+- stage: Build
+  jobs:
+  - job: BuildJob
+    displayName: 'Run Node.js Build in Docker'
+    pool:
+      vmImage: 'ubuntu-latest'
+    timeoutInMinutes: 60
+    workspace:
+      clean: all
+    steps:
+    - checkout: self
+
+    # Create .env file from Variable Group.
+    - task: Bash@3
+      displayName: 'Create .env file from Variable Group'
+      inputs:
+        targetType: 'inline'
+        script: |
+          cat > $(Build.SourcesDirectory)/.env << EOF
+          VITE_AZURE_CLIENT_ID=$(VITE_AZURE_CLIENT_ID)
+          VITE_AZURE_TENENT_ID=$(VITE_AZURE_TENENT_ID)
+          VITE_AZURE_REDIRECT=$(VITE_AZURE_REDIRECT)
+          VITE_API_URL=$(VITE_API_URL)
+          VITE_TOAST_POSITION=$(VITE_TOAST_POSITION)
+          VITE_NATIVE_LOGIN=$(VITE_NATIVE_LOGIN)
+          VITE_TOAST_AUTOCLOSE=$(VITE_TOAST_AUTOCLOSE)
+          VITE_ROLES='$(VITE_ROLES)'
+          VITE_EXCLUDED_PERMISSIONS='$(VITE_EXCLUDED_PERMISSIONS)'
+          VITE_ROLES_OBJECT_ID='$(VITE_ROLES_OBJECT_ID)'
+          VITE_SITE_NAME=$(VITE_SITE_NAME)
+          VITE_APP_NAME=$(VITE_APP_NAME)
+          VITE_APP_URL=$(VITE_APP_URL)
+          VITE_EXTERNAL_URL=$(VITE_EXTERNAL_URL)
+          VITE_X_API_Key=$(VITE_X_API_Key)
+          EOF
+
+    - task: UniversalPackages@0
+      displayName: 'Publish env to Azure Artifacts'
+      inputs:
+        command: 'publish'
+        publishDirectory: '$(Build.SourcesDirectory)'
+        vstsFeedPublish: 'YondrOne/react-env-files'
+        vstsFeedPackagePublish: '$(PackageName)'
+        vstsPackageVersion: '$(Build.BuildNumber)'
+        packagePublishDescription: 'Environment file for $(Build.SourceBranchName) - Build $(Build.BuildNumber)'
+
+    - script: |
+          echo "########### Running build in Docker container ###########"
+          docker run --rm -u $(id -u):$(id -g) \
+            -e HOME=/tmp \
+            -v $(Build.SourcesDirectory):/mnt \
+            -w /mnt node:latest bash -c "
+            pwd && ls -al /mnt && 
+            npm config set @dhx:registry https://npm.dhtmlx.com &&
+            npm install --legacy-peer-deps &&
+            npm run build &&
+            mkdir -p /mnt/binaries &&
+            ls -la /mnt &&
+            tar -cvvf /mnt/binaries/${{ variables.ApplicationName }}.tar -C /mnt dist &&
+            ls -la /mnt/binaries
+          "
+      displayName: 'Run Node.js Build in Docker'
+      env:
+         VITE_APP_BUILD_VERSION : $(Build.BuildNumber) 
+
+    - publish: $(Build.SourcesDirectory)/binaries
+      artifact: binaries
+      displayName: 'Upload Pipeline Artifact'
+
+    - script: |
+        echo "########### Build failed ###########"
+      condition: failed()
+      displayName: 'Set build result to FAILED'
+
+# - stage: Deploy_Development_v2
+#   dependsOn: Build
+#   condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'development'))
+#   jobs:
+#   - deployment: DeployJob
+#     displayName: 'Deploy'
+#     environment:
+#       name: ${{ variables.VMEnvironment }}
+#       resourceType: VirtualMachine
+#     strategy:
+#       runOnce:
+#         deploy:
+#           steps:
+#             - task: DownloadPipelineArtifact@2
+#               inputs:
+#                 buildType: 'current'
+#                 artifactName: 'binaries'
+#                 targetPath: '$(Build.ArtifactStagingDirectory)'
+
+#             - script: |
+#                 echo "############### Deploying application on ${{ variables.VMEnvironment }} ############"
+#                 echo "Build.ArtifactStagingDirectory is $(Build.ArtifactStagingDirectory)"
+#                 tar -xvf $(Build.ArtifactStagingDirectory)/${{ variables.ApplicationName }}.tar -C ${{ variables.targetDir }}
+#                 cp /opt/yondr_ui/config/config.json /opt/yondr_ui/app/dist/config.json
+#               displayName: 'Deploy Application'
+
+#             - script: |
+#                 echo "########### Cleaning up downloaded artifact ##########"
+#                 rm -rf $(Build.ArtifactStagingDirectory)/${{ variables.ApplicationName }}.tar
+#               displayName: 'Clean up Artifact'

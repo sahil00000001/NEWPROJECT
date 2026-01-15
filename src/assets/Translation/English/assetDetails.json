@@ -1,0 +1,9 @@
+{
+  "dataPoints": "Data Points",
+  "failedFocusEndpoint": "Failed to focus the endpoint",
+  "endPointName": "EndPoint Name",
+  "description": "Description",
+  "source": "Source",
+  "currentValue": "Current Value",
+  "focus": "Focus"
+}

@@ -1,0 +1,12 @@
+{
+    "telemetry":"Telemetry",
+    "endpoints":"Endpoints",
+    "tagName":"Tag Name",
+    "source":"Source",
+    "unit":"Unit",
+    "description":"Description",
+    "location":"Location",
+    "recordedAt":"Recorded At",
+    "ingestedAt":"Ingested At",
+    "value":"Value"
+}

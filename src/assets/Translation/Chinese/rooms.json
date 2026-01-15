@@ -1,0 +1,17 @@
+{
+  "roomDeleted": "房间已成功删除",
+  "addNewRoom": "添加新房间",
+  "editRoom": "编辑房间",
+  "roomNameRequired": "房间名称是必填项",
+  "roomName": "房间名称",
+  "description": "描述",
+  "roomNamePlaceholder": "在此输入房间名称...",
+  "DescriptionPlaceholder": "在此输入描述...",
+  "roomCreated": "房间创建成功",
+  "roomNamePattern": "房间名称只能包含字母、连字符和数字",
+  "roomUpdated": "房间更新成功",
+  "roomMinCharacter": "房间名称至少需要 2 个字符",
+  "roomMaxCaracter": "房间名称最多 50 个字符",
+  "room": "房间",
+  "deleteContentForAssets": "可能有资产与此房间相关或位于此房间。您确定要删除吗？"
+}

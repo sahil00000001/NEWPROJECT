@@ -1,0 +1,74 @@
+.popup-text {
+  font-size: 14px;
+  line-height: 2.5 !important;
+  font-weight: 400;
+}
+.alarm-name {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  width: 400px;
+}
+
+.delete-icon {
+  position: fixed;
+}
+.cancel-icon {
+  position: fixed;
+}
+
+.delete-img,
+.success-img,
+.warning-img,
+.info-img .cancel-icon {
+  width: 136px;
+  height: 136px;
+  border-radius: 100%;
+  padding: 17px;
+  box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.1215686275),
+    0 4px 4px rgba(0, 0, 0, 0.0784313725), 0 0 28px -12px rgba(0, 0, 0, 1.05098);
+}
+
+.delete-img {
+  // Using theme color from CP_THEME
+  background-color: var(--delete-img-bg, #ff4848);
+}
+.cancel-img {
+  width: 150px;
+  height: 150px;
+}
+.success-img {
+  background-color: #00a76f;
+}
+
+.warning-img {
+  background-color: #ff9921;
+}
+
+.info-img {
+  background-color: #58d4eb;
+}
+
+.dialog-title {
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  letter-spacing: 0.0075em;
+  -webkit-flex: 0 0 auto;
+  -ms-flex: 0 0 auto;
+  flex: 0 0 auto;
+  font-weight: 700;
+  font-size: 21px;
+  color: #212b36;
+  align-items: center;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  position: relative;
+  top: 35px;
+}
+
+.dialog-content {
+  padding-top: 30px;
+  color: #71717a;
+}

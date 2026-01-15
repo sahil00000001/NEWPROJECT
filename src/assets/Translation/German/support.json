@@ -1,0 +1,40 @@
+{
+  "Support": "Support",
+  "India": "Indien",
+  "Ireland": "Irland",
+  "Netherlands": "Niederlande",
+  "Singapore": "Singapur",
+  "United States": "Vereinigte Staaten",
+  "United Kingdom": "Vereinigtes Königreich",
+
+  "Support_Descriptions": {
+    "P1": "Vollständiger Ausfall von YondrOne, Verlust von CAFM-Workflows, keine YondrOne-Benutzer können sich anmelden und keine Problemumgehung ist möglich",
+    "P2": "Wichtige Funktion nicht verfügbar, erhebliche Benutzerauswirkungen, Problemumgehung kann vorhanden sein",
+    "P3": "Geringfügiges Funktionsproblem, begrenzte Benutzerauswirkungen, Problemumgehung verfügbar",
+    "P4": "Verbesserungsanfrage oder geringfügiges Problem, minimale Benutzerauswirkungen"
+  },
+
+  "YondrOne Support": "YondrOne Support",
+  "Significantissuewithwidespreadimpact?": "Erhebliches Problem mit weitreichenden Auswirkungen?",
+  "Pleasecallthe": "Bitte rufen Sie den",
+  "YondrServiceDesk": "Yondr Service Desk",
+  "24hoursadayx7daysaweek": "24 Stunden am Tag, 7 Tage die Woche",
+
+  "Support_Instructions": {
+    "I1": "Um ein Support-Ticket für YondrOne mit der niedrigsten Priorität zu erstellen, senden Sie eine E-Mail an",
+    "I2": "Um ein Support-Ticket zu erstellen und die Ticket-Support-Priorität manuell zuzuweisen."
+  },
+
+  "YondrHelp": "YondrHelp",
+  "directly": "direkt",
+  "EmailSupportTooltip": "E-Mail",
+
+  "CreateSupportTicket": "Support-Ticket Erstellen",
+  "YondrOneTicketPriorities": "YondrOne Ticket-Prioritäten",
+  "Support_Titles": {
+    "P1": "Kritisch - System Ausgefallen",
+    "P2": "Hoch - Kritischer Funktionsverlust",
+    "P3": "Mittel - Nicht-Kritische Funktion",
+    "P4": "Niedrig - Keine Kundenauswirkung"
+  }
+}

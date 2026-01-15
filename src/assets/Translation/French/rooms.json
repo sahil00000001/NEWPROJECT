@@ -1,0 +1,17 @@
+{
+    "roomDeleted": "Salle supprimée avec succès",
+    "addNewRoom": "Ajouter une nouvelle salle",
+    "editRoom": "Modifier la salle",
+    "roomNameRequired": "Le nom de la salle est requis",
+    "roomName": "Nom de la salle",
+    "description": "Description",
+    "roomNamePlaceholder": "Entrez le nom de la salle ici...",
+    "DescriptionPlaceholder": "Entrez la description ici...",
+    "roomCreated": "La nouvelle salle a été ajoutée avec succès à l'application.",
+    "roomNamePattern": "Le nom de la salle ne peut contenir que des lettres, des traits d'union et des chiffres.",
+    "roomUpdated": "Les détails de la salle ont été mis à jour avec succès",
+    "roomMinCharacter": "Le nom de la salle doit comporter au moins 2 caractères.",
+    "roomMaxCaracter": "Le nom de la salle doit comporter au maximum 50 caractères.",
+    "room":"Salle",
+    "deleteContentForAssets":"Il peut y avoir des actifs associés ou situés dans cette pièce. Êtes-vous sûr de vouloir supprimer "
+}

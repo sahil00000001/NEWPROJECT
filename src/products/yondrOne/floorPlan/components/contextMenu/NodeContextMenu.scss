@@ -1,0 +1,30 @@
+.context-menu {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+  .menu-item {
+    padding: 8px 16px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #f5f5f5;
+    }
+  }
+
+  .color-options {
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .color-option {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "assetId": "资产 ID",
+  "assetName": "资产名称",
+  "fieldName": "字段名称",
+  "oldValue": "旧值",
+  "newValue": "新值",
+  "modifiedBy": "修改人",
+  "modifiedOn": "修改时间",
+  "comments": "备注",
+  "assetAuditLogs": "资产审计日志",
+  "audits": "审计",
+  "administration": "管理"
+}

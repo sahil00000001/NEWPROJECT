@@ -1,0 +1,23 @@
+{
+  "locationDeleted": "Lokasi berjaya dipadam",
+  "addNewLocation": "Tambah Lokasi Baharu",
+  "editLocation": "Sunting Lokasi",
+  "locationNameRequired": "Nama Lokasi diperlukan",
+  "locationName": "Nama Lokasi",
+  "description": "Penerangan",
+  "locationNamePlaceholder": "Masukkan Nama Lokasi di sini...",
+  "DescriptionPlaceholder": "Masukkan penerangan di sini...",
+  "locationCreated": "Lokasi berjaya dicipta",
+  "clientLocationAlias": "Alias Lokasi Pelanggan",
+  "siteLocationAlias": "Alias Lokasi Tapak",
+  "siteLocationNamePlaceholder": "Masukkan Alias Lokasi Tapak di sini...",
+  "clientLocationNamePlaceholder": "Masukkan Alias Lokasi Pelanggan di sini...",
+  "locationUpdated": "Lokasi berjaya dikemas kini.",
+  "siteLocationAliasPattern": "hanya sengkang, aksara dan nombor dibenarkan",
+  "clientLocationAliasPattern": "hanya sengkang, aksara dan nombor dibenarkan",
+  "locationNamePattern": "Nama Lokasi hanya boleh mengandungi huruf, sengkang, dan nombor.",
+  "locationMinCharacter": "Nama Lokasi mesti mempunyai sekurang-kurangnya 2 aksara.",
+  "locationMaxCaracter": "Nama Lokasi mestilah tidak melebihi 50 aksara.",
+  "invalidInput": "Masukkan input yang sah",
+  "deleteContentForAssets": "Mungkin terdapat aset yang dikaitkan dengan atau terletak di lokasi ini. Adakah anda pasti mahu memadam "
+}

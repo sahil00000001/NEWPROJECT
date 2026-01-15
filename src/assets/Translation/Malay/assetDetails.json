@@ -1,0 +1,9 @@
+{
+  "dataPoints": "Titik data",
+  "failedFocusEndpoint": "Gagal memfokuskan titik akhir",
+  "endPointName": "Nama titik akhir",
+  "description": "Penerangan",
+  "source": "Sumber",
+  "currentValue": "Nilai semasa",
+  "focus": "Fokus"
+}

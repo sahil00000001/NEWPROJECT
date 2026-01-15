@@ -1,0 +1,9 @@
+{
+    "searchHere":"Search here ...",
+    "itemPerPage":"Items per page",
+    "searchAssetsPlaceholder": "Search assets here ...",
+    "Search" : {
+        "M1": "No tickets or assets found",
+        "M2": "Please enter at least 3 characters to search"
+    }
+}

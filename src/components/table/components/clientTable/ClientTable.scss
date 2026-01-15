@@ -1,0 +1,99 @@
+.no-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 1;
+  margin: 0px 0px -21px -3px;
+  .buttons {
+    right: 19px;
+    position: relative;
+  }
+}
+.MuiDataGrid-columnHeaderTitleContainer .MuiIconButton-root {
+  margin-left: 10px;
+}
+.no-data img {
+  margin-right: -35px;
+  margin-bottom: -30px;
+}
+
+@media (max-width: 768px) {
+  .custom-search-bar {
+    width: 185px !important;
+  }
+
+  .site-container .inner-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px !important;
+  }
+  .custom-site-button {
+    border-radius: 8px !important;
+  }
+}
+
+.icon-custom {
+  vertical-align: middle;
+}
+
+.custom-export-button {
+  border-radius: 8px !important;
+}
+
+.custom-site-button {
+  border-radius: 8px !important;
+}
+
+.apps-icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.apps-icon-wrapper:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-field="actions"] .MuiDataGrid-sortIcon,
+[data-field="actions"] .MuiDataGrid-iconButtonContainer {
+  display: none;
+  pointer-events: none !important;
+  cursor: default !important;
+}
+
+[data-field="actions"].MuiDataGrid-columnHeader {
+  pointer-events: auto;
+  cursor: default !important;
+}
+.custom-pagination .MuiFormControl-root {
+    height: 40px !important; 
+}
+
+.multi-line-cell {
+  white-space: normal !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: -webkit-box !important;
+ 
+  -webkit-box-orient: vertical !important;
+  line-height: 1.2 !important;
+  max-height: 2.4em !important; /* 2 lines * line-height */
+}
+ .MuiDataGrid-virtualScrollerContent .MuiDataGrid-row.Mui-selected {
+  background-color: #ececec !important;
+}
+
+[data-field="actions"].MuiDataGrid-cell {
+  padding: 8px 16px !important;
+}

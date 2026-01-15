@@ -1,0 +1,17 @@
+{
+  "roomDeleted": "Bilik berjaya dipadam",
+  "addNewRoom": "Tambah Bilik Baharu",
+  "editRoom": "Sunting Bilik",
+  "roomNameRequired": "Nama Bilik diperlukan",
+  "roomName": "Nama Bilik",
+  "description": "Penerangan",
+  "roomNamePlaceholder": "Masukkan nama bilik di sini...",
+  "DescriptionPlaceholder": "Masukkan penerangan di sini...",
+  "roomCreated": "Bilik berjaya dicipta",
+  "roomNamePattern": "Nama Bilik hanya boleh mengandungi huruf, sempang, dan nombor.",
+  "roomUpdated": "Bilik berjaya dikemas kini",
+  "roomMinCharacter": "Nama Bilik mesti sekurang-kurangnya 2 aksara.",
+  "roomMaxCaracter": "Nama Bilik tidak boleh melebihi 50 aksara.",
+  "room": "Bilik",
+  "deleteContentForAssets": "Mungkin terdapat aset yang dikaitkan dengan atau terletak di bilik ini. Adakah anda pasti mahu memadam?"
+}

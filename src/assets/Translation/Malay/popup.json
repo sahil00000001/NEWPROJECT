@@ -1,0 +1,17 @@
+{
+  "danger": {
+    "title": "Pengesahan",
+    "content": "Adakah anda mahu memadam {data} yang dipilih?",
+    "cancel": "Batal",
+    "yes": "Ya"
+  },
+  "warning": {
+    "title": "Amaran Suhu",
+    "content": "Suhu aset 2233 melebihi tahap yang dibenarkan.",
+    "close": "Tutup",
+    "takeAction": "Ambil Tindakan"
+  },
+  "success": {
+
+  }
+}

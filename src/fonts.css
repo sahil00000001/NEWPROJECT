@@ -1,0 +1,53 @@
+/* Avenir Light - 300 */
+@font-face {
+  font-family: 'Avenir';
+  src: local('Avenir Light'), url('/fonts/AvenirLight.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Avenir Book - 350 */
+@font-face {
+  font-family: 'Avenir';
+  src: local('Avenir Book'), url('/fonts/AvenirBook.ttf') format('truetype');
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Avenir Regular - 400 */
+@font-face {
+  font-family: 'Avenir';
+  src: local('Avenir'), url('/fonts/AvenirRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Avenir Heavy - 700 */
+@font-face {
+  font-family: 'Avenir';
+  src: local('Avenir Heavy'), url('/fonts/AvenirHeavy.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Avenir Black - 900 */
+@font-face {
+  font-family: 'Avenir';
+  src: local('Avenir Black'), url('/fonts/AvenirBlack.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Avenir Oblique - 400 */
+@font-face {
+  font-family: 'Avenir';
+  src: local('Avenir Oblique'), url('/fonts/AvenirOblique.ttf') format('OTF');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

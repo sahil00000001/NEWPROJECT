@@ -1,0 +1,23 @@
+{
+  "locationDeleted": "Ubicación eliminada con éxito",
+  "addNewLocation": "Agregar nueva ubicación",
+  "editLocation": "Editar ubicación",
+  "locationNameRequired": "El nombre de la ubicación es obligatorio",
+  "locationName": "Nombre de la ubicación",
+  "description": "Descripción",
+  "locationNamePlaceholder": "Ingrese el nombre de la ubicación aquí...",
+  "DescriptionPlaceholder": "Ingrese la descripción aquí...",
+  "locationCreated": "La ubicación ha sido añadida a la aplicación.",
+  "clientLocationAlias": "Alias de la ubicación del cliente",
+  "siteLocationAlias": "Alias de la ubicación del sitio",
+  "siteLocationNamePlaceholder": "Ingrese el alias de la ubicación aquí...",
+  "clientLocationNamePlaceholder": "Ingrese el alias de la ubicación del cliente aquí...",
+  "locationUpdated": "Los detalles de la ubicación se han actualizado con éxito.",
+  "siteLocationAliasPattern": "solo se permiten guiones, caracteres y números",
+  "clientLocationAliasPattern": "solo se permiten guiones, caracteres y números",
+  "locationNamePattern": "El nombre de la ubicación solo puede contener letras, guiones y números.",
+  "locationMinCharacter": "El nombre de la ubicación debe tener al menos 2 caracteres.",
+  "locationMaxCaracter": "El nombre de la ubicación debe tener como máximo 50 caracteres.",
+  "invalidInput": "Ingrese una entrada válida",
+  "deleteContentForAssets":"Pueden haber activos asociados o ubicados en esta ubicación. ¿Está seguro de que desea eliminar "
+}

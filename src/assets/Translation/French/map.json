@@ -1,0 +1,20 @@
+{
+    "City": "Ville",
+    "Map": "Carte",
+    "MaxMW": "Max MW",
+    "MWUsage": "Utilisation MW",
+    "PUE": "PUE",
+    "Compare": "Comparer",
+    "SiteComparison": "Comparaison de sites",
+    "SelectSite": "Sélectionner un site",
+    "AddtoCompare": "Ajouter à comparer",
+    "RemovefromCompare": "Retirer de la comparaison",
+    "Humidity": "Humidité",
+    "Temperature": "Température",
+    "CurrentDCIE": "DCIE actuel",
+    "CurrentPUE": "PUE actuel",
+    "SelectaSite": "Sélectionner un site",
+    "Metrics": "Métriques",
+    "compareSiteDefaultMessage": "Sélectionnez au moins 2 sites pour comparer les métriques"
+  }
+  

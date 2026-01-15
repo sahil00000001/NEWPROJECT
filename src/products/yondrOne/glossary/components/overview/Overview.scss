@@ -1,0 +1,104 @@
+.alphabet-navigation-container {
+  background-color: #DDE6ED;
+  border-radius: 8px;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.alphabet-navigation {
+  display: flex;
+  justify-content: left;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.card-container {
+  overflow-y: auto;
+  padding: 16px;
+  padding-top: 0px;
+  padding-bottom: 10px;
+  max-height: calc(100vh - 360px) !important;
+}
+
+.term-card {
+  margin-bottom: 16px;
+}
+
+.term-item {
+  margin-bottom: 8px;
+}
+
+.term-name {
+  font-weight: bold;
+  color: #000;
+}
+
+.term-definition {
+  color: #757575;
+  padding-top: 5px;
+}
+
+.letter-header {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1A202C;
+}
+
+button.selected-tab {
+  color: black;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-thickness: 2px;
+}
+
+button {
+  text-transform: none;
+}
+
+.glossary-container {
+  width: 100%;
+  margin: auto;
+  padding-top: 15px;
+}
+
+.inner-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.table-container {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  margin-bottom: 80px;
+}
+
+.css-dspvvc-MuiPaper-root-MuiCard-root {
+  height: calc(100vh - 306px) !important;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+}
+
+.css-1ey6dje-MuiTabs-root {
+  margin-top: -15px;
+}
+
+.css-jpln7h-MuiTabs-scroller {
+  margin-bottom: 6px !important;
+}
+.break-word {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}

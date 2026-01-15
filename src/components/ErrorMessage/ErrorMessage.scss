@@ -1,0 +1,11 @@
+.error-message {
+  color: rgb(239, 68, 68);
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;  
+  svg {
+    flex-shrink: 0;
+    vertical-align: middle;
+  }
+}

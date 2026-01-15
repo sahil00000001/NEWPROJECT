@@ -1,0 +1,135 @@
+
+
+@media screen and (max-width: 768px) {
+  .menu-button {
+    margin-left: 5px !important;
+    margin-right: 10px !important;
+    
+    &:focus,
+    &:hover {
+      outline: none;
+    }
+  }
+  
+  .logo {
+    padding-right: 0 !important;
+    margin-left: 4px;
+  }
+  .mobile-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: flex-end;
+
+    .MuiIconButton-root {
+      padding: 8px !important;
+      margin: 0 !important;
+      min-width: auto;
+      
+      &:focus,
+      &:hover {
+        outline: none;
+        background-color: transparent;
+      }
+
+      .MuiSvgIcon-root {
+        font-size: 1.25rem;
+      }
+    }
+
+    .searchbar-wrapper {
+      margin: 0;
+      padding: 0;
+      width: auto;
+      
+      .mobile-search-icon {
+        padding: 8px !important;
+        margin: 0 !important;
+      }
+    }
+    
+    .MuiSelect-root {
+      margin: 0;
+      height: 35px;
+    }
+
+    .notification-button {
+      padding: 8px !important;
+      margin: 0 !important;
+    }
+    
+    .profile-button {
+      padding: 8px !important;
+      margin: 0 !important;
+      
+      &:focus,
+      &:hover {
+        outline: none;
+        background-color: transparent;
+      }
+    }
+  }
+}
+
+.custom-select {
+  width: 200px;
+}
+IconButton {
+  outline: none;
+}
+.logo {
+  padding-right: 3%;
+  align-items: center;
+  display: flex;
+}
+.active-item {
+  background: #000 !important;
+  color: #fff !important;
+}
+.active-item svg {
+  color: #fff;
+}
+
+.profile {
+  width: 2rem;
+  &:focus,
+  &:hover {
+    outline: none;
+    background-color: unset;
+  }
+}
+.menu-button {
+  margin-left: 0;
+  &:focus,
+  &:hover {
+    outline: none;
+  }
+}
+button:hover {
+  background-color: transparent;
+  background-image: none;
+}
+.profile-icon {
+  margin-left: -6px;
+  margin-right: 8px;
+}
+
+.MuiStack-root {
+  gap: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .logo-img {
+    content: url('../../assets/yondr.png') !important;
+    max-width: 1.5rem !important;
+  }
+}
+
+.MuiAvatar-root {
+  .MuiAvatar-img {
+    padding: 0
+  }
+}
+
+
+

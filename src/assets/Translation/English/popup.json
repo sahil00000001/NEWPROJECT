@@ -1,0 +1,17 @@
+{
+    "danger":{
+        "title": "Confirmation",
+        "content": "Do you want to delete the selected {data} ?",
+        "cancel": "Cancel",
+        "yes": "Yes"
+    },
+    "warning":{
+        "title": "Temperature Alert",
+        "content": "Temperature of asset 2233 is above limited level.",
+        "close": "Close",
+        "takeAction": "Take Action"
+    },
+    "success":{
+        
+    }
+}

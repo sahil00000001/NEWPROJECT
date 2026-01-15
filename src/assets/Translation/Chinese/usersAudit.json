@@ -1,0 +1,14 @@
+{
+  "userAuditLogs": "用户审计日志",
+  "userID": "用户ID",
+  "userEmail": "用户电子邮件",
+  "fieldName": "字段名称",
+  "oldValue": "旧值",
+  "newValue": "新值",
+  "modifiedBy": "修改人",
+  "modifiedOn": "修改时间",
+  "comments": "备注",
+  "noauditlogsfound": "未找到审计日志",
+  "Administration": "管理",
+  "audits": "审计"
+}

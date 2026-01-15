@@ -1,0 +1,21 @@
+{
+  "TaskGroupTitle": "Aufgabengruppe",
+  "CreateTaskGroup": "Erstellen",
+  "MaintenanceGroup": "Wartungsgruppe",
+  "Description": "Beschreibung",
+  "Tasks": "Aufgaben",
+  "MaintenanceGroupPlaceholder": "Name der Wartungsgruppe eingeben...",
+  "MaintenanceGroupName": "Name der Wartungsgruppe",
+  "GroupDescriptionPlaceholder": "Gruppenbeschreibung eingeben...",
+  "GroupDescription": "Gruppenbeschreibung",
+  "MaintenanceTaskPlaceholder": "Wartungsaufgabe eingeben...",
+  "MaintenanceTask": "Wartungsaufgabe",
+  "EditTaskGroup": "Aufgabengruppe bearbeiten",
+  "AddTaskGroup": "Aufgabengruppe hinzufügen",
+  "MaintenanceGroupNameRequired": "Der Name der Wartungsgruppe ist erforderlich",
+  "GroupDescriptionRequired": "Die Gruppenbeschreibung ist erforderlich",
+  "MaintenanceTaskRequired": "Die Wartungsaufgabe ist erforderlich",
+  "TaskGroupDeleted": "Aufgabengruppe erfolgreich gelöscht",
+  "wrong": "Etwas ist schiefgelaufen, bitte versuchen Sie es erneut",
+  "assetType": "Vermögensart"
+}

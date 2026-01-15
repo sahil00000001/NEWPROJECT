@@ -1,0 +1,698 @@
+.main-content-box {
+  margin: 0;
+  padding: 0px !important;
+  overflow: hidden;
+  height: 100vh;
+  position: relative;
+}
+.ps-sidebar-root {
+  height: calc(100vh - 120px); // Adjust 60px to match your footer height
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  .ps-sidebar-container {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-bottom: 20px;
+
+    // Hide scrollbar
+    &::-webkit-scrollbar {
+      width: 0px;
+      display: none;
+    }
+
+    &::-webkit-scrollbar-track {
+      display: none;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      display: none;
+    }
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+}
+
+.parent-label {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: "space-between";
+  width: "100%";
+}
+
+.navigation-toolbar {
+  padding-left: 0px;
+  padding-right: 10px;
+}
+
+.MuiListItemIcon-root {
+  min-width: 35px;
+}
+
+.menu-list-collapsed {
+  padding: 10px 7px 10px 10px;
+
+  .ps-menuitem-root.dashboard-menu-item {
+    margin-left: 11px;
+
+    a.ps-menu-button {
+      margin-right: 20px;
+    }
+  }
+
+  .selected {
+    font-weight: 500;
+    color: var(--nav-text) !important;
+    background-color: var(--nav-main-menu-bg-selected);
+    border-radius: 10px;
+
+    .ps-menu-icon:hover,
+    .ps-menu-icon:focus,
+    .ps-menu-icon:active {
+      color: var(--nav-icon);
+    }
+
+    .ps-menu-label:hover,
+    .ps-menu-label:focus,
+    .ps-menu-label:active {
+      font-weight: 500;
+      color: var(--nav-text);
+    }
+
+    .submenu-selected {
+      .ps-menu-button {
+        background-color: var(--nav-selected-bg);
+
+        .ps-menu-icon {
+          color: var(--nav-icon);
+        }
+      }
+    }
+  }
+
+  .ps-menu-icon {
+    color: var(--nav-icon);
+  }
+
+  li.ps-menuitem-root.ps-submenu-root {
+    //width: 228px;
+    overflow: hidden;
+    padding: 0;
+  }
+
+  .ps-menu-button {
+    color: var(--nav-text) !important;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 10px;
+  }
+
+  .ps-menu-button:hover {
+    font-weight: 500;
+    color: var(--nav-text) !important;
+    background-color: var(--nav-hover-bg) !important;
+
+
+    .ps-menu-icon {
+      color: var(--nav-icon);
+    }
+
+    .ps-submenu-expand-icon {
+      color: var(--nav-text);
+    }
+  }
+
+  .ps-submenu-content {
+    background-color: var(--nav-background);
+
+    // Hide scrollbar
+    &::-webkit-scrollbar {
+      width: 0px;
+      display: none;
+    }
+
+    &::-webkit-scrollbar-track {
+      display: none;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      display: none;
+    }
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .ps-submenu-content.ps-open {
+    li.ps-menuitem-root.submenu-item-left {
+      padding: 0px;
+
+      a.ps-menu-button:hover,
+      a.ps-menu-button:focus,
+      a.ps-menu-button:active {
+        background-color: var(--nav-hover-bg) !important;
+        border: none;
+      }
+
+      .ps-menu-label a {
+        color: var(--nav-text) !important;
+      }
+
+      .ps-menu-label a:hover {
+        color: var (--nav-text) !important;
+      }
+    }
+  }
+
+  li.ps-menuitem-root.ps-submenu-root {
+    .submenu-selected,
+    .submenu-item-left {
+      padding: 0;
+
+      a.ps-menu-button {
+        padding: 5px 10px;
+        margin: 3px 15px;
+        height: 40px;
+      }
+    }
+  }
+
+  li.ps-menuitem-root.ps-submenu-root {
+
+    padding: 0px;
+    border-radius: 10px;
+    box-shadow: 0 0px 0px 0px #0000001f, 0 4px 4px #00000014,
+      0 0 28px -12px #0000000d;
+    margin-bottom: 3px;
+
+    a.ps-menu-button {
+      padding: 0 20px 0 0px;
+      height: 40px;
+    }
+
+    a.ps-menu-button.ps-open {
+      border-radius: 10px 10px 0px 0px;
+      background-color: var(--nav-main-menu-bg-selected);
+      height: 40px;
+
+      span.ps-menu-icon.ps-open {
+        color: var(--nav-text);
+
+      }
+
+      span.ps-menu-label.ps-open {
+        color: var(--nav-text);
+      }
+
+      span.ps-submenu-expand-icon.ps-open {
+        color: var(--nav-text);
+      }
+    }
+
+    .ps-submenu-content.ps-open {
+      background-color: var(--nav-submenu-bg);
+      border-radius: 0px 0px 10px 10px;
+
+      a .ps-menu-button {
+        font-weight: 500;
+        color: var(--nav-text) !important;
+        background-color: var(--nav-selected-bg) !important;
+        border-radius: 10px;
+        border: 1px solid #d7d7d7;
+
+        .ps-menu-icon {
+          color: var(--nav-icon);
+        }
+
+        .ps-submenu-expand-icon {
+          color: var(--nav-icon);
+        }
+      }
+
+      a .ps-menu-button:hover {
+        font-weight: 500;
+        color: var(--nav-text) !important;
+        background-color: transparent !important;
+        border: none !important;
+      }
+
+      a .ps-menu-button:active {
+        border: none !important;
+      }
+
+      .ps-menu-button:focus {
+        border: none !important;
+
+        .ps-menu-icon {
+          color: var(--nav-icon);
+        }
+      }
+    }
+  }
+}
+
+.menu-list-open {
+  top: 8px;
+  position: absolute;
+  color: var(--nav-text) !important;
+
+  span {
+    color: var(--nav-text);
+  }
+
+  .ps-menu-label {
+    display: none !important;
+  }
+
+  .ps-submenu-expand-icon {
+    display: none !important;
+  }
+
+  .ps-menu-icon {
+    color: #ffffff !important;
+  }
+
+  .ps-menuitem-root.dashboard-menu-item {
+    margin-left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    a.ps-menu-button {
+      color: var(--nav-text);
+      padding: 12px !important;
+      margin: 0 auto !important;
+      width: 50px;
+      height: 50px;
+      justify-content: center;
+      display: flex;
+      align-items: center;
+
+    }
+
+    span.ps-menu-label {
+      width: 50px;
+      font-size: 12px;
+    }
+  }
+
+  [data-testid="ps-menu-button-test-id"] {
+    flex-direction: column;
+  }
+
+  [data-testid="ps-submenu-content-test-id"] {
+    width: 180px;
+    color: #637381 !important;
+    flex-direction: row;
+
+    li.ps-menuitem-root.submenu-item-left {
+
+      a.ps-menu-button {
+        span.ps-menu-icon {
+          margin-left: 0px;
+          margin-right: 0px !important;
+        }
+      }
+
+      a.ps-menu-button:hover,
+      a.ps-menu-button:focus,
+      a.ps-menu-button:active {
+        background-color: var(--nav-selected-bg) !important;
+        border: none;
+      }
+
+      .ps-menu-label a {
+        color: var(--nav-text) !important;
+      }
+
+      .ps-menu-label a:hover {
+        color: var(--nav-text) !important;
+      }
+    }
+  }
+
+  .ps-sidebar-root.ps-collapsed {
+    width: 88px !important;
+    min-width: 88px !important;
+  }
+
+  .ps-submenu-expand-icon span {
+    width: 0px;
+  }
+
+  span.ps-submenu-expand-icon {
+    top: 36% !important;
+    right: 14px !important;
+  }
+
+  span.ps-submenu-expand-icon.ps-open {
+    top: 36% !important;
+    right: 14px !important;
+  }
+
+  .ps-submenu-expand-icon:before {
+    display: inline-block !important;
+    transition: transform 0.3s !important;
+    border-right: 2px solid currentcolor !important;
+    border-bottom: 2px solid currentcolor !important;
+    width: 5px !important;
+    height: 5px !important;
+    transform: rotate(-45deg) !important;
+    content: "" !important;
+    font-weight: 500 !important;
+    font-size: small !important;
+  }
+
+  .selected {
+    font-weight: 500;
+    color: var(--nav-text) !important;
+    background-color: var(--nav-hover-bg) !important;
+    border-radius: 10px;
+
+    .ps-menu-icon:hover,
+    .ps-menu-icon:focus,
+    .ps-menu-icon:active {
+      color: var(--nav-icon);
+    }
+
+    .ps-menu-label:hover,
+    .ps-menu-label:focus,
+    .ps-menu-label:active {
+      font-weight: 500;
+      color: var(--nav-text) !important;
+    }
+
+
+  }
+
+  .selected-menu-item {
+    font-weight: 500;
+    color: var(--nav-text) !important;
+    border-radius: 10px;
+
+    .ps-menu-icon:hover,
+    .ps-menu-icon:focus,
+    .ps-menu-icon:active {
+      color: var(--nav-icon);
+    }
+
+    .ps-menu-label:hover,
+    .ps-menu-label:focus,
+    .ps-menu-label:active {
+      font-weight: 500;
+      color: var(--nav-text) !important;
+    }
+
+    .submenu-selected:active,
+    .submenu-selected:focus,
+    .submenu-selected:hover {
+      border: none !important;
+    }
+  }
+
+  .ps-menu-button:hover,
+  .ps-menu-button:active,
+  .ps-menu-button:focus {
+    font-weight: 500;
+    color: var(--nav-text) !important;
+    background-color: var(--nav-hover-bg) !important;
+    border-radius: 10px;
+
+    .ps-menu-icon {
+      color: #212b36;
+    }
+
+    .ps-submenu-expand-icon {
+      color: #212b36;
+    }
+  }
+
+  .ps-submenu-content {
+    background-color: var(--nav-submenu-bg);
+    border-radius: 0px 0px 10px 10px;
+
+    .ps-menu-label {
+      display: block !important;
+    }
+  }
+
+  li.ps-menuitem-root.ps-submenu-root {
+    margin-left: 6px;
+    width: 66px;
+
+    a.ps-menu-button {
+      border-radius: 10px !important;
+      padding: 12px 8px !important;
+      margin: 0 !important;
+      justify-content: center;
+      display: flex;
+      align-items: center;
+
+      .ps-menu-label {
+        width: 50px;
+        font-size: 12px;
+      }
+    }
+
+    a.ps-menu-button.ps-open {
+      .ps-menu-icon.ps-open {
+        color: var(--nav-icon);
+      }
+
+      .ps-submenu-expand-icon.ps-open {
+        color: var(--nav-icon);
+      }
+    }
+
+    .ps-submenu-content {
+      background-color: var(--nav-submenu-bg);
+      border-radius: 10px 10px 10px 10px;
+      top: 10% !important;
+
+      a .ps-menu-button {
+        font-weight: 500;
+        color: var(--nav-text) !important;
+        background-color: var(--nav-selected-bg) !important;
+        border-radius: 10px;
+        border: 1px solid #d7d7d7;
+
+        a .ps-menu-icon {
+          color: var(--nav-icon);
+        }
+
+        a .ps-submenu-expand-icon {
+          color: var(--nav-icon);
+        }
+      }
+
+      .ps-menu-button:hover {
+        background-color: transparent !important;
+        border: none !important;
+      }
+
+      .ps-menu-button:active {
+        background-color: transparent !important;
+      }
+
+      .ps-menu-button:focus {
+        background-color: transparent !important;
+        border: none !important;
+
+        .ps-menu-icon {
+          color: var(--nav-icon);
+        }
+      }
+    }
+  }
+
+  li.ps-menuitem-root.ps-submenu-root:has([title*="Tickets"]) .ps-submenu-content {
+    top: 10% !important;
+  }
+
+  li.ps-menuitem-root.ps-submenu-root:has([title*="Administration"]) .ps-submenu-content {
+    top: 10% !important;
+  }
+
+  li.ps-menuitem-root.ps-submenu-root:has([title*="Maintenance"]) .ps-submenu-content {
+    top: 55% !important;
+  }
+
+  li.ps-menuitem-root.ps-submenu-root:nth-child(5) .ps-submenu-content {
+    top: 0% !important;
+  }
+}
+
+aside.ps-sidebar-root.ps-collapsed {
+  width: 88px;
+  min-width: 88px;
+}
+
+// Ensure menu buttons are clickable when sidebar is collapsed
+.ps-sidebar-root.ps-collapsed {
+  overflow: visible !important; // Allow submenu to overflow
+
+  .ps-menu-button {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    user-select: none !important;
+
+    &:hover {
+      cursor: pointer !important;
+    }
+
+    &:active {
+      cursor: pointer !important;
+    }
+  }
+
+  // Ensure SubMenu root is clickable
+  li.ps-menuitem-root.ps-submenu-root {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    overflow: visible !important; // Ensure submenu is not clipped
+
+    .ps-menu-button {
+      cursor: pointer !important;
+      pointer-events: auto !important;
+    }
+  }
+
+  // Ensure menu container allows overflow
+  .ps-menu {
+    overflow: visible !important;
+    overflow-x: visible !important;
+    overflow-y: visible !important;
+  }
+
+  // Ensure sidebar container allows overflow
+  .ps-sidebar-container {
+    overflow: visible !important;
+    overflow-x: visible !important;
+  }
+
+  // Ensure submenu overlay is visible when sidebar is collapsed
+  li.ps-menuitem-root.ps-submenu-root {
+    position: relative !important;
+    z-index: 1600 !important; // Ensure parent has high z-index
+    overflow: visible !important; // Ensure submenu is not clipped
+
+    .ps-submenu-content {
+      position: absolute !important;
+      left: calc(100% + 4px) !important; // Position right next to the menu item with small gap
+      top: 0 !important; // Align with the top of the menu item - override any specific top rules
+      z-index: 1600 !important; // Higher than header (1400) and sidebar (1300)
+      background-color: var(--nav-submenu-bg) !important;
+      border-radius: 10px !important;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+      min-width: 200px !important;
+      padding: 8px !important;
+      overflow: visible !important; // Ensure content is not clipped
+      // Smooth transitions - ensure it's visible when open
+      opacity: 0 !important;
+      transform: translateX(-8px) !important;
+      transition: opacity 0.15s ease-out, transform 0.15s ease-out !important;
+      pointer-events: none !important;
+      visibility: hidden !important;
+      display: block !important; // Ensure it's displayed
+
+      &.ps-open {
+        opacity: 1 !important;
+        transform: translateX(0) !important;
+        pointer-events: auto !important;
+        visibility: visible !important;
+        display: block !important; // Ensure it's displayed when open
+      }
+
+      // Override any specific top positioning rules when collapsed
+      &[style*="top"] {
+        top: 0 !important;
+      }
+    }
+
+    // Override specific menu item top rules when collapsed
+    &:has([title*="Tickets"]) .ps-submenu-content,
+    &:has([title*="Administration"]) .ps-submenu-content,
+    &:has([title*="Maintenance"]) .ps-submenu-content,
+    &:nth-child(5) .ps-submenu-content {
+      top: 0 !important;
+    }
+  }
+}
+
+.ps-sidebar-container {
+  padding-top: 5px;
+  margin-left: -3px;
+}
+
+@media only screen and (max-width: 768px) {
+  .ps-sidebar-root.ps-collapsed {
+    display: none !important;
+  }
+
+  .MuiDrawer-paper {
+    width: 100% !important;
+  }
+
+  .ps-sidebar-root {
+    position: absolute !important;
+  }
+}
+
+// GLOBAL SELECTED STATES
+.ps-menu-button.selected {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.css-16jesut>.ps-menu-button .ps-submenu-content .ps-menu-button.submenu-selected {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: var(--nav-text) !important;
+}
+
+.dashboard-menu-item.selected {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+span.ps-menu-icon {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.menu-svg-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: inline-block;
+  vertical-align: middle;
+  margin-top: -8px;
+  stroke-width: 2;
+  font-weight: bold;
+}
+
+
+.ps-menu-button .menu-svg-icon,
+.ps-menuitem-root .menu-svg-icon {
+  filter: brightness(0) invert(1);
+}
+
+.menu-list-collapsed .submenu-selected .menu-svg-icon,
+.menu-list-collapsed .ps-open .menu-svg-icon,
+.menu-list-collapsed .ps-menu-button.ps-open>.ps-menu-icon .menu-svg-icon {
+  filter: invert(30%) sepia(93%) saturate(3207%) hue-rotate(1deg) brightness(101%) contrast(98%);
+}
+
+.menu-list-open .menu-svg-icon {
+  filter: brightness(0) invert(1) !important;
+}
+
+.menu-list-open .ps-submenu-content .menu-svg-icon {
+  filter: brightness(0) invert(1) !important;
+}
+.menu-svg-icon[data-icon="historicalticket"] {
+  width: 23px;
+  height: 23px;
+}
+

@@ -1,0 +1,23 @@
+{
+  "locationDeleted": "Location deleted successfully",
+  "addNewLocation": "Add New Location",
+  "editLocation": "Edit Location",
+  "locationNameRequired": "Location Name is required",
+  "locationName": "Location Name",
+  "description": "Description",
+  "locationNamePlaceholder": "Enter Location Name here...",
+  "DescriptionPlaceholder": "Enter description here...",
+  "locationCreated": "Location Created Successfully",
+  "clientLocationAlias": "Client Location Alias",
+  "siteLocationAlias": "Site Location Alias",
+  "siteLocationNamePlaceholder": "Enter Site Location Alias here...",
+  "clientLocationNamePlaceholder": "Enter Client Location Alias here...",
+  "locationUpdated": "Location updated successfully.",
+  "siteLocationAliasPattern":"only hyphen,characters and numbers are allowed",
+  "clientLocationAliasPattern":"only hyphen,characters and numbers are allowed",
+  "locationNamePattern":"Location Name can only contain letters, hyphens, and numbers.",
+  "locationMinCharacter":"Location Name must have at least 2 characters.",
+  "locationMaxCaracter":"Location Name must be at most 50 characters.",
+  "invalidInput":"Enter valid input",
+  "deleteContentForAssets":"There can be assets associated with or located at this location. Are you sure you want to delete "
+}

@@ -1,0 +1,20 @@
+{
+    "buildingDelete": "Bâtiment supprimé avec succès",
+    "addNewBuilding": "Ajouter un nouveau bâtiment",
+    "editBuilding": "Modifier le bâtiment",
+    "aliasNameRequired": "Le nom d'alias est requis",
+    "buildingNameRequired": "Le nom du bâtiment est requis",
+    "buildingName": "Nom du bâtiment",
+    "aliasName": "Nom d'alias",
+    "description": "Description",
+    "buildingNamePlaceholder": "Entrez le nom du bâtiment ici...",
+    "buildingAliasNamePlaceholder": "Entrez le nom d'alias du bâtiment ici...",
+    "DescriptionPlaceholder": "Entrez la description ici...",
+    "buildingCreated": "Le bâtiment a été ajouté à l'application",
+    "buildingNamePattern": "Le nom du bâtiment ne contient que des caractères, des chiffres et des tirets",
+    "buildingContactPattern": "Le nom d'alias ne contient que des caractères, des chiffres et des tirets",
+    "buildingUpdated": "Les détails du bâtiment ont été mis à jour avec succès",
+    "buildingsMinLength": "La longueur minimale doit être supérieure à 2 caractères.",
+    "building": "Bâtiment",
+    "deleteContentForAssets":"Il peut y avoir des actifs associés ou situés dans ce bâtiment. Êtes-vous sûr de vouloir supprimer "
+}

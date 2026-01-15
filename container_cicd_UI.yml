@@ -1,0 +1,72 @@
+trigger:
+  branches:
+    include:
+      - development
+      - uat
+      - staging
+      - production
+  batch: true    
+ 
+pr:
+  branches:
+    include:
+      - development
+      - uat
+      - staging
+      - production
+ 
+resources:
+  repositories:
+  - repository: SharedRepository
+    type: git
+    name: YondrOne/SharedRepository
+    ref: refs/heads/main
+
+variables:
+  - ${{ if eq(variables['Build.SourceBranchName'], 'development') }}:
+    - template: container-deployment-config/dev.yml
+    - group: y1_ui_container_dev_env
+  - ${{ elseif eq(variables['Build.SourceBranchName'], 'uat') }}:
+    - template: container-deployment-config/uat.yml
+    - group: y1_ui_container_uat_env
+  - ${{ elseif eq(variables['Build.SourceBranchName'], 'staging') }}:
+    - template: container-deployment-config/staging.yml
+  - ${{ elseif eq(variables['Build.SourceBranchName'], 'production') }}:
+    - template: container-deployment-config/prod.yml
+ 
+stages:
+- stage: BuildAndPush
+  jobs:
+  - job: BuildAndPush
+    pool:
+      vmImage: 'ubuntu-latest'
+    steps:
+      - template: pipelines/build-push-container-UI.yml@SharedRepository
+        parameters:
+          azureSubscription: $(azureSubscription)
+          azureContainerRegistry: $(azureContainerRegistry)
+          environment: $(environment)
+          applicationName: $(applicationName)
+          repository: $(repository)
+          imageName: $(acrurl)/$(repository):$(Build.BuildNumber)
+          dockerfilePath: $(dockerfilePath)
+          resourceGroup: $(resourceGroup)
+
+- stage: DeployDev
+  dependsOn: BuildAndPush
+  condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'development'))
+  jobs:
+  - job: Deploy
+    pool:
+      vmImage: 'ubuntu-latest'
+    steps:
+      - template: pipelines/deploy_container.yml@SharedRepository
+        parameters:
+          azureSubscription: $(azureSubscription)
+          azureContainerRegistry: $(azureContainerRegistry)
+          environment: $(environment)
+          applicationName: $(applicationName)
+          repository: $(repository)
+          imageName: $(acrurl)/$(repository):$(Build.BuildNumber)
+          dockerfilePath: $(dockerfilePath)
+          resourceGroup: $(resourceGroup)

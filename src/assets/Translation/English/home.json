@@ -1,0 +1,13 @@
+{
+  "Alarms": "Alarms",
+  "UpdateMessage": "Alarm updated successfully",
+  "Home": "Home",
+  "dashboard": "Dashboard",
+  "editWidgets": "Edit Widgets",
+  "welcomeText": "Your data center management experience starts here. Customise your dashboard to track key metrics, monitor performance, and streamline operations with just a few clicks. Tailor the view to fit your needs—whether it's power usage, cooling efficiency, or real-time alerts gives you the control to visualise and manage it all.",
+  "welcomeTextClient": "Through this portal, you can easily raise support tickets, access and request reports, and manage document approvals—all in one place. Your data center’s performance, transparency, and security are our top priorities.",
+  "welcomeTo": "Welcome to",
+  "welcomeSubText": "Ready to Personalise your experience?",
+  "configureDashboard": "Configure Dashboard",
+  "manageColumns": "Manage Columns"
+}

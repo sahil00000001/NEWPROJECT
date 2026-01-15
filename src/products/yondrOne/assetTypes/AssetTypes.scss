@@ -1,0 +1,16 @@
+.site-container {
+  background-color: #F9F9F9;
+  // height: 100vh !important;
+
+  .inner-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px !important;
+
+    .title {
+      
+      font-weight: 600;
+      font-size: 24px;
+    }
+  }
+}

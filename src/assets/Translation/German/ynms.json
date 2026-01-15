@@ -1,0 +1,8 @@
+{
+  "YNMS-Assets": "YNMS Vermögenswerte",
+  "YNMSAssetCreated": "YNMS Vermögenswert erfolgreich erstellt",
+  "YNMSAssetUpdated": "YNMS Vermögenswert erfolgreich aktualisiert",
+  "YNMSAssetDeleted": "YNMS Vermögenswert erfolgreich gelöscht",
+  "addNewAsset": "Neues YNMS-Asset hinzufügen",
+  "EditAsset": "YNMS Asset bearbeiten"
+}

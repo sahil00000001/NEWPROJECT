@@ -1,0 +1,14 @@
+{
+  "userAuditLogs": "Registros de Auditoría de Usuarios",
+  "userID": "ID de Usuario",
+  "userEmail": "Correo Electrónico del Usuario",
+  "fieldName": "Nombre del Campo",
+  "oldValue": "Valor Anterior",
+  "newValue": "Valor Nuevo",
+  "modifiedBy": "Modificado por",
+  "modifiedOn": "Modificado el",
+  "comments": "Comentarios",
+  "noauditlogsfound": "No se encontraron registros de auditoría",
+  "Administration": "Administración",
+  "audits": "Auditorías"
+}

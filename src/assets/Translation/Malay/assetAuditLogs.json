@@ -1,0 +1,13 @@
+{
+  "assetId": "ID Aset",
+  "assetName": "Nama Aset",
+  "fieldName": "Nama Medan",
+  "oldValue": "Nilai Lama",
+  "newValue": "Nilai Baharu",
+  "modifiedBy": "Diubah Oleh",
+  "modifiedOn": "Diubah Pada",
+  "comments": "Komen",
+  "assetAuditLogs": "Log Audit Aset",
+  "audits": "Audit",
+  "administration": "Pentadbiran"
+}

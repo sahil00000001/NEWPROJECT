@@ -1,0 +1,19 @@
+{
+"City": "City",
+"Map": "Map",
+"MaxMW": "Utility Load",
+"MWUsage": "IT Load",
+"PUE": "PUE",
+"Compare": "Compare",
+"SiteComparison": "Site Comparison",
+"SelectSite": "Select Site",
+"AddtoCompare": "Add to Compare",
+"RemovefromCompare": "Remove from Compare",
+"Humidity": "Out Humidity",
+"Temperature": "Out Temperature",
+"CurrentDCIE": "Current DCIE",
+"CurrentPUE": "Current PUE",
+"SelectaSite": "Select a Site",
+"Metrics": "Metrics",
+"compareSiteDefaultMessage": "Select at least 2 sites to compare metrics"
+}

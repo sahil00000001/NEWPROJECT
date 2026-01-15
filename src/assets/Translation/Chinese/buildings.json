@@ -1,0 +1,20 @@
+{
+  "buildingDelete": "建筑已成功删除",
+  "addNewBuilding": "添加新建筑",
+  "editBuilding": "编辑建筑",
+  "aliasNameRequired": "别名是必填项",
+  "buildingNameRequired": "建筑名称是必填项",
+  "buildingName": "建筑名称",
+  "aliasName": "别名",
+  "description": "描述",
+  "buildingNamePlaceholder": "请输入建筑名称...",
+  "buildingAliasNamePlaceholder": "请输入建筑别名...",
+  "DescriptionPlaceholder": "请输入描述...",
+  "buildingCreated": "建筑创建成功",
+  "buildingNamePattern": "建筑名称只能包含连字符、字母和数字",
+  "buildingContactPattern": "别名只能包含连字符、字母和数字",
+  "buildingUpdated": "建筑更新成功",
+  "buildingsMinLength": "建筑名称至少需要 2 个字符",
+  "building": "建筑",
+  "deleteContentForAssets": "此建筑可能关联或包含资产。您确定要删除吗？"
+}

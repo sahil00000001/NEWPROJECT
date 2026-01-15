@@ -1,0 +1,41 @@
+.select-all-section {
+    text-align: end;
+    margin-bottom: 10px;
+}
+
+.select-all-section button {
+    background-color: transparent;
+    text-transform: capitalize;
+    border-style: none;
+}
+
+.select-all-section button:hover {
+    background-color: transparent;
+    border-style: none;
+    cursor: pointer;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+}
+
+.TaskGroupButton {
+    border-radius: 10px !important;
+    color: #fff;
+    background-color: #FA4616 !important;
+    text-transform: none;
+    &:hover {
+        background-color: #FA4616 !important;
+    }
+    text-transform: none !important;
+}
+
+.TaskGrouptitle {
+    color: black !important;
+    
+    font-weight: 500 !important;
+    font-size: 24px !important;
+  }
+  

@@ -1,0 +1,56 @@
+{
+  "Company": "Entreprise",
+  "FirstName": "Prénom",
+  "LastName": "Nom de famille",
+  "Email": "E-mail",
+  "ContactNumber": "Téléphone",
+  "Ldaps": "LDAPS",
+  "Jobtitle": "Titre du poste",
+  "Notes": "Notes",
+  "Support": "Soutien",
+  "Contacts": "Kontakte",
+  "Actions": "Actions",
+  "contactDeleted":"Kontakt supprimé avec succès",
+  "invalidEmail": "Format d'email invalide",
+    "emailMaxLength": "Seules 200 caractères max. autorisés",
+    "emailRequired": "L'email est requis",
+    "firstNameMaxLength": "Seules 100 caractères max. autorisés",
+    "firstNamePattern": "Seules les lettres, espaces, -, ', . autorisés",
+    "lastNameMaxLength": "Seules 100 caractères max. autorisés",
+    "lastNamePattern": "Seules les lettres, espaces, -, ', . autorisés",
+    "companyMaxLength": "Seules 100 caractères max. autorisés",
+    "companyPattern": "Seules les lettres, espaces, -, ', . autorisés",
+    "phoneMaxLength": "Seules 20 caractères max. autorisés",
+    "phonePattern": "Seulement chiffres, (), -, espaces autorisés",
+    "notesMaxLength": "Seules 1000 caractères max. autorisés",
+    "addNewContact": "Ajouter un nouveau contact",
+    "editContact": "Modifier le contact",
+    "email": "Email",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "company": "Entreprise",
+    "phone": "Téléphone",
+    "notes": "Notes",
+    "cancel": "Annuler",
+    "save": "Sauvegarder",
+    "contactAdded": "Le contact a été ajouté à l'application.",
+    "notesNoHtml":"Notes ne doit pas contenir de balises HTML",
+    "EmailInvalid": "Entrez un email valide.",
+    "contactUpdated":"Les détails du contact ont été mis à jour.",
+    "notCreated":"Contact non créé",
+    "unAuthorised":"Non autorisé",
+    "enterEmail": "Entrez l'email ici ...",
+    "enterFirstName": "Entrez le prénom ici ...",
+    "enterLastName": "Entrez le nom ici ...",
+    "enterCompany": "Entrez le nom de l'entreprise ici ...",
+    "enterPhone": "Entrez le numéro de téléphone ici ..." ,
+    "enterNotes": "Entrez des notes ici ...",
+    "singleSpaceAllowed": "Seule une espace unique est autorisée."
+  
+
+
+
+
+
+
+}

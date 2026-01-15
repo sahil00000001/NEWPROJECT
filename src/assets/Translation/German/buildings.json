@@ -1,0 +1,20 @@
+{
+    "buildingDelete": "Gebäude erfolgreich gelöscht",
+    "addNewBuilding": "Neues Gebäude hinzufügen",
+    "editBuilding": "Gebäude bearbeiten",
+    "aliasNameRequired": "Alias-Name ist erforderlich",
+    "buildingNameRequired": "Gebäudename ist erforderlich",
+    "buildingName": "Gebäudename",
+    "aliasName": "Alias-Name",
+    "description": "Beschreibung",
+    "buildingNamePlaceholder": "Geben Sie hier den Namen des Gebäudes ein...",
+    "buildingAliasNamePlaceholder": "Geben Sie hier den Alias-Namen des Gebäudes ein...",
+    "DescriptionPlaceholder": "Beschreibung hier eingeben...",
+    "buildingCreated": "Das Gebäude wurde zur Anwendung hinzugefügt",
+    "buildingNamePattern": "Der Gebäudename enthält nur Buchstaben, Zahlen und Bindestriche",
+    "buildingContactPattern": "Der Aliasname enthält nur Buchstaben, Zahlen und Bindestriche",
+    "buildingUpdated": "Die Gebäudedetails wurden erfolgreich aktualisiert",
+    "buildingsMinLength": "Die Mindestlänge sollte mehr als 2 Zeichen betragen.",
+    "building": "Gebäude",
+    "deleteContentForAssets":"Es können sich Vermögenswerte in diesem Gebäude befinden oder mit ihm verknüpft sein. Sind Sie sicher, dass Sie löschen möchten "
+}

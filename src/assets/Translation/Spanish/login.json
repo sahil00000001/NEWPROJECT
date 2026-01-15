@@ -1,0 +1,23 @@
+{
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+  "enterEmail": "Ingrese su dirección de correo electrónico",
+  "enterPassword": "Ingrese su contraseña segura",
+  "signIn": "Iniciar sesión",
+  "singleSignOn": "Inicio de sesión único",
+  "ssoDescription": "Haga clic en el botón Inicio de sesión único para iniciar sesión en Yondr|One.",
+  "or": "O",
+  "hidePassword": "Ocultar contraseña",
+  "showPassword": "Mostrar contraseña",
+  "sendOTP": "Enviar código",
+  "sending": "Enviando...",
+  "enterOTP": "Ingrese el código",
+  "enter6DigitOTP": "Ingrese el código de 6 dígitos",
+  "verifyOTP": "Verificar código",
+  "verifying": "Verificando...",
+  "resendOTP": "Reenviar código",
+  "resending": "Reenviando...",
+  "changeEmail": "Cambiar correo electrónico",
+  "resendOTPIn": "Reenviar código en",
+  "otpSentMessage": "Hemos enviado un código de 6 dígitos a"
+}

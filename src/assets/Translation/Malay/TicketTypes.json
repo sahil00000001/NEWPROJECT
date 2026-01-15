@@ -1,0 +1,18 @@
+{
+  "incident_management": {
+    "title": "Pengurusan Insiden",
+    "description": "Sebarang isu yang memberi kesan harus dinaikkan sebagai insiden"
+  },
+  "corrective": {
+    "title": "Penyelenggaraan Pembetulan",
+    "description": "Memulakan Penyelenggaraan Pembetulan"
+  },
+  "monitoring_control": {
+    "title": "Pemantauan & Kawalan",
+    "description": "Sebarang peristiwa yang perlu direkodkan harus dinaikkan melalui jenis tiket ini"
+  },
+  "maintenance_management": {
+    "title": "Pengurusan Penyelenggaraan",
+    "description": "Memulakan Pengurusan Penyelenggaraan"
+  }
+}

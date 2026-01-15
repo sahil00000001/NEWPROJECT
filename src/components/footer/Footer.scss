@@ -1,0 +1,23 @@
+// Footer.scss
+.yondr-footer-container {
+  .footer-content {
+    background-color: #000;
+    color: #fff;
+    text-align: right;
+    position: sticky;
+    overflow: hidden;
+    width: 100%;
+    box-sizing: border-box;
+    bottom: 0;
+    // padding-right: 20px;
+
+    .footer-text {
+      // position: relative;
+      // z-index: 1;
+      // font-weight: 500;
+      // font-size: 15px;
+      // letter-spacing: 0.5px;
+      // line-height: 1.5;
+    }
+  }
+}

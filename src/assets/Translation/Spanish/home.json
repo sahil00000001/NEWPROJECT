@@ -1,0 +1,12 @@
+{
+  "Alarms": "Alarmas",
+  "UpdateMessga": "Alarm updated successfully",
+  "Home": "Hogar",
+  "editWidgets": "Editar widgets",
+  "welcomeText": "Su experiencia en gestión de centros de datos comienza aquí. Personalice su panel de control para rastrear métricas clave, monitorear el rendimiento y optimizar las operaciones con solo unos clics. Adapte la vista a sus necesidades, ya sea consumo de energía, eficiencia de refrigeración o alertas en tiempo real, y obtenga el control para visualizar y gestionar todo.",
+  "welcomeTextClient": "Through this portal, you can easily raise support tickets, access and request reports, and manage document approvals—all in one place. Your data center’s performance, transparency, and security are our top priorities.",
+  "welcomeTo": "Bienvenido a",
+  "welcomeSubText": "Prepárese para personalizar su experiencia?",
+  "configureDashboard": "Configurar el panel de control",
+  "manageColumns": "Administrar columnas"
+}

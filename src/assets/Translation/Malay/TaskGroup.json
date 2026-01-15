@@ -1,0 +1,21 @@
+{
+  "TaskGroupTitle": "Kumpulan Tugasan",
+  "CreateTaskGroup": "Cipta",
+  "MaintenanceGroup": "Kumpulan Penyelenggaraan",
+  "Description": "Penerangan",
+  "Tasks": "Tugasan",
+  "MaintenanceGroupPlaceholder": "Masukkan Nama Kumpulan Penyelenggaraan...",
+  "MaintenanceGroupName": "Nama Kumpulan Penyelenggaraan",
+  "GroupDescriptionPlaceholder": "Masukkan Penerangan Kumpulan...",
+  "GroupDescription": "Penerangan Kumpulan",
+  "MaintenanceTaskPlaceholder": "Masukkan Tugasan Penyelenggaraan...",
+  "MaintenanceTask": "Tugasan Penyelenggaraan",
+  "EditTaskGroup": "Sunting Kumpulan Tugasan",
+  "AddTaskGroup": "Tambah Kumpulan Tugasan",
+  "MaintenanceGroupNameRequired": "Nama Kumpulan Penyelenggaraan Diperlukan",
+  "GroupDescriptionRequired": "Penerangan Kumpulan Diperlukan",
+  "MaintenanceTaskRequired": "Tugasan Penyelenggaraan Diperlukan",
+  "TaskGroupDeleted": "Kumpulan Tugasan berjaya dipadam",
+  "wrong": "Ada yang tidak kena, sila cuba lagi",
+  "assetType": "Jenis Aset"
+}

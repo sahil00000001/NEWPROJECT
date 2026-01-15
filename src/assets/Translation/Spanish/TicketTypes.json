@@ -1,0 +1,18 @@
+{
+  "incident_management": {
+    "title": "Gestión de Incidentes",
+    "description": "Cualquier problema que haya causado un impacto debe registrarse como un incidente"
+  },
+  "corrective": {
+    "title": "Mantenimiento Correctivo",
+    "description": "Iniciando un Mantenimiento Correctivo"
+  },
+  "monitoring_control": {
+    "title": "Monitoreo y Control",
+    "description": "Cualquier evento que necesite ser registrado debe levantarse a través de este tipo de ticket"
+  },
+  "maintenance_management": {
+    "title": "Gestión del Mantenimiento",
+    "description": "Iniciando una Gestión del Mantenimiento"
+  }
+}

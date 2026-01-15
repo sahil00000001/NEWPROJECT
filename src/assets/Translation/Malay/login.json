@@ -1,0 +1,23 @@
+{
+  "email": "E-mel",
+  "password": "Kata laluan",
+  "enterEmail": "Masukkan alamat e-mel anda",
+  "enterPassword": "Masukkan kata laluan kuat anda",
+  "signIn": "Log masuk",
+  "singleSignOn": "Log Masuk Tunggal",
+  "ssoDescription": "Klik butang Log Masuk Tunggal untuk log masuk ke Yondr|One.",
+  "or": "ATAU",
+  "hidePassword": "Sembunyikan kata laluan",
+  "showPassword": "Tunjukkan kata laluan",
+  "sendOTP": "Hantar kod",
+  "sending": "Menghantar...",
+  "enterOTP": "Masukkan kod",
+  "enter6DigitOTP": "Masukkan kod 6 digit",
+  "verifyOTP": "Sahkan kod",
+  "verifying": "Mengesahkan...",
+  "resendOTP": "Hantar semula kod",
+  "resending": "Menghantar semula...",
+  "changeEmail": "Tukar e-mel",
+  "resendOTPIn": "Hantar semula kod dalam",
+  "otpSentMessage": "Kami telah menghantar kod 6 digit ke"
+}

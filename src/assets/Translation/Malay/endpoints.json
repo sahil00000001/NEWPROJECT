@@ -1,0 +1,12 @@
+{
+  "telemetry": "Telemetri",
+  "endpoints": "Titik Akhir",
+  "tagName": "Nama Tag",
+  "source": "Sumber",
+  "unit": "Unit",
+  "description": "Penerangan",
+  "location": "Lokasi",
+  "recordedAt": "Dirakam Pada",
+  "ingestedAt": "Dimasukkan Pada",
+  "value": "Nilai"
+}

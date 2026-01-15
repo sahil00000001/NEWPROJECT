@@ -1,0 +1,12 @@
+{
+  "Alarms": "Alarmes",
+  "UpdateMessage": "Alarme mise à jour avec succès",
+  "Home": "Maison",
+  "editWidgets": "Modifier les widgets",
+  "welcomeText": "Votre expérience de gestion de centre de données commence ici. Personnalisez votre tableau de bord pour suivre les indicateurs clés, surveiller les performances et rationaliser les opérations en quelques clics. Adaptez la vue à vos besoins, qu'il s'agisse de la consommation d'énergie, de l'efficacité du refroidissement ou des alertes en temps réel, pour visualiser et gérer tout cela.",
+  "welcomeTextClient": "Through this portal, you can easily raise support tickets, access and request reports, and manage document approvals—all in one place. Your data center’s performance, transparency, and security are our top priorities.",
+  "welcomeTo": "Bienvenue dans",
+  "welcomeSubText": "Préparez-vous pour personnaliser votre experience?",
+  "configureDashboard": "Configurer le tableau de bord",
+  "manageColumns": "Gérer les colonnes"
+}

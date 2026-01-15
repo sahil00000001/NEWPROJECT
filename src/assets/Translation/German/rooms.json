@@ -1,0 +1,17 @@
+{
+  "roomDeleted": "Habitación eliminada con éxito",
+  "addNewRoom": "Agregar nueva habitación",
+  "editRoom": "Editar habitación",
+  "roomNameRequired": "El nombre de la habitación es obligatorio",
+  "roomName": "Nombre de la habitación",
+  "description": "Descripción",
+  "roomNamePlaceholder": "Introduzca el nombre de la habitación aquí...",
+  "DescriptionPlaceholder": "Beschreibung hier eingeben...",
+  "roomCreated": "La nueva habitación se ha añadido con éxito a la aplicación.",
+  "roomNamePattern": "El nombre de la habitación solo puede contener letras, guiones y números.",
+  "roomUpdated": "Los detalles de la habitación se han actualizado con éxito",
+  "roomMinCharacter": "El nombre de la habitación debe tener al menos 2 caracteres.",
+  "roomMaxCaracter": "El nombre de la habitación debe tener como máximo 50 caracteres.",
+  "room": "Raum",
+  "deleteContentForAssets": "Es können sich Vermögenswerte in diesem Raum befinden oder mit ihm verknüpft sein. Sind Sie sicher, dass Sie löschen möchten "
+}

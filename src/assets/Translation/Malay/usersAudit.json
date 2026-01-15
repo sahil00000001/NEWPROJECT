@@ -1,0 +1,14 @@
+{
+  "userAuditLogs": "Log Audit Pengguna",
+  "userID": "ID Pengguna",
+  "userEmail": "E-mel Pengguna",
+  "fieldName": "Nama Medan",
+  "oldValue": "Nilai Lama",
+  "newValue": "Nilai Baru",
+  "modifiedBy": "Diubah Oleh",
+  "modifiedOn": "Diubah Pada",
+  "comments": "Komen",
+  "noauditlogsfound": "Tiada log audit dijumpai",
+  "Administration": "Pentadbiran",
+  "audits": "Audit"
+}

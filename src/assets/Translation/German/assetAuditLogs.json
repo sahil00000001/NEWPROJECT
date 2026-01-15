@@ -1,0 +1,13 @@
+{
+  "assetId": "Asset-ID",
+  "assetName": "Asset-Name",
+  "fieldName": "Feldname",
+  "oldValue": "Alter Wert",
+  "newValue": "Neuer Wert",
+  "modifiedBy": "Geändert von",
+  "modifiedOn": "Geändert am",
+  "comments": "Kommentar",
+  "assetAuditLogs": "Asset-Auditprotokolle",
+  "audits": "Prüfungen",
+  "administration": "Verwaltung"
+}

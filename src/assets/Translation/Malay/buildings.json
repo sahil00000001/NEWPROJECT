@@ -1,0 +1,20 @@
+{
+  "buildingDelete": "Bangunan berjaya dipadam",
+  "addNewBuilding": "Tambah Bangunan Baharu",
+  "editBuilding": "Sunting Bangunan",
+  "aliasNameRequired": "Nama Alias diperlukan",
+  "buildingNameRequired": "Nama Bangunan diperlukan",
+  "buildingName": "Nama Bangunan",
+  "aliasName": "Nama Alias",
+  "description": "Penerangan",
+  "buildingNamePlaceholder": "Masukkan nama bangunan di sini...",
+  "buildingAliasNamePlaceholder": "Masukkan nama alias bangunan di sini...",
+  "DescriptionPlaceholder": "Masukkan penerangan di sini...",
+  "buildingCreated": "Bangunan berjaya dicipta",
+  "buildingNamePattern": "Nama Bangunan hanya boleh mengandungi tanda sengkang, huruf dan nombor",
+  "buildingContactPattern": "Nama Alias hanya boleh mengandungi tanda sengkang, aksara dan nombor",
+  "buildingUpdated": "Bangunan berjaya dikemas kini",
+  "buildingsMinLength": "Nama Bangunan mesti sekurang-kurangnya 2 aksara.",
+  "building": "Bangunan",
+  "deleteContentForAssets": "Mungkin terdapat aset yang dikaitkan dengan atau terletak di bangunan ini. Adakah anda pasti mahu memadam "
+}

@@ -1,0 +1,188 @@
+.widget-table-view {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  margin-top: 0 !important;
+
+  .MuiDataGrid-row {
+    max-height: 40px !important;
+    min-height: 40px !important;
+  }
+
+  .widget-table-view {
+    background-color: white;
+    z-index: 99;
+    position: relative;
+  }
+
+  .widget-table-view .MuiDataGrid-columnHeader {
+    height: 40px !important;
+    background-color: #dde6ed;
+  }
+
+  .widget-table-view .MuiDataGrid-footerContainer {
+    min-height: 10px !important;
+  }
+
+  .MuiDataGrid-cell {
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    min-height: 40px !important;
+    max-height: 40px !important;
+  }
+
+  .data-grid-container {
+    flex: 1;
+    min-height: 0;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    .MuiDataGrid-root {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+
+      .MuiDataGrid-main {
+        flex: 1;
+        width: 100%;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .MuiDataGrid-columnHeaders {
+        flex-shrink: 0; // Ensure header doesn't shrink
+        position: sticky;
+        top: 0;
+        z-index: 2; // Ensure it's above the virtual scroller
+      }
+
+      .MuiDataGrid-virtualScroller {
+        flex: 1;
+        overflow-y: auto; // Explicitly set vertical scrolling
+        overflow-x: hidden; // Prevent horizontal scrolling if not needed
+      }
+
+      .MuiDataGrid-footerContainer {
+        flex-shrink: 0;
+        position: sticky;
+        bottom: 0;
+        z-index: 2;
+      }
+    }
+  }
+  .no-data {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+
+    img {
+      text-align: center;
+      margin-bottom: 0 !important;
+      margin-right: 0 !important;
+    }
+
+    p {
+      margin: 0;
+      color: rgba(0, 0, 0, 0.6);
+      font-size: 13px;
+      font-weight: 500;
+    }
+  }
+}
+
+.icon-custom {
+  vertical-align: middle;
+}
+
+.apps-icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  position: relative;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+}
+
+@media (max-width: 768px) {
+  .custom-search-bar {
+    width: 185px !important;
+  }
+
+  .site-container .inner-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px !important;
+  }
+
+  .custom-site-button {
+    border-radius: 8px !important;
+  }
+}
+.custom-export-button,
+.custom-site-button {
+  border-radius: 8px !important;
+}
+.MuiDataGrid-columnHeader[data-field="value"] .MuiDataGrid-columnSeparator,
+.MuiDataGrid-columnHeader[data-field="market"] .MuiDataGrid-columnSeparator,
+.MuiDataGrid-columnHeader[data-field="difference"] .MuiDataGrid-columnSeparator,
+.MuiDataGrid-columnHeader[data-field="date"] .MuiDataGrid-columnSeparator,
+.MuiDataGrid-columnHeader[data-field="createdDate"] .MuiDataGrid-columnSeparator,
+.MuiDataGrid-columnHeader[data-field="rUnixTimeAt"] .MuiDataGrid-columnSeparator,
+.MuiDataGrid-columnHeader[data-field="operationalStatus"] .MuiDataGrid-columnSeparator {
+  display: none;
+}
+.MuiDataGrid-row:last-of-type {
+  border-bottom: none; 
+}
+.css-1tdeh38 {
+  border: none !important; 
+  margin: 0 !important;    
+  padding: 0 !important;  
+}
+.MuiDataGrid-footerContainer {
+  position: relative;
+  border-bottom: 1px solid #dcdcdc; 
+}
+.MuiDataGrid-scrollbarFiller.MuiDataGrid-scrollbarFiller--header {
+  background-color: #dde6ed;
+}
+.MuiDataGrid-root {
+  --DataGrid-topContainerHeight: 35px; 
+}
+.MuiDataGrid-scrollbar.MuiDataGrid-scrollbar--vertical {
+  z-index: 0;
+}
+.MuiTablePagination-toolbar  {
+  min-height: 30px !important;
+}
+.MuiTablePagination-displayedRows {
+ margin: 0;
+}
+.MuiDataGrid-filler  div {
+  border-top: unset !important;
+}
+.MuiTablePagination-select{
+  text-align: center !important;
+}

@@ -1,0 +1,14 @@
+{
+  "userAuditLogs": "User Audit Logs",
+  "userID": "User ID",
+  "userEmail": "User Email",
+  "fieldName": "Field Name",
+  "oldValue": "Old Value",
+  "newValue": "New Value",
+  "modifiedBy": "Modified By",
+  "modifiedOn": "Modified On",
+  "comments": "Comments",
+  "noauditlogsfound": "No audit logs found",
+   "Administration": "Administration",
+   "audits": "Audits"
+}

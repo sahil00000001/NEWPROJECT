@@ -1,0 +1,23 @@
+{
+  "email": "Email",
+  "password": "Password",
+  "enterEmail": "Enter your email address",
+  "enterPassword": "Enter your strong password",
+  "signIn": "Sign In",
+  "singleSignOn": "Single Sign On",
+  "ssoDescription": "Click the Single Sign On button to Sign in to Yondr|One.",
+  "or": "OR",
+  "hidePassword": "Hide Password",
+  "showPassword": "Show Password",
+  "sendOTP": "Send OTP",
+  "sending": "Sending...",
+  "enterOTP": "Enter OTP",
+  "enter6DigitOTP": "Enter 6-digit OTP",
+  "verifyOTP": "Verify OTP",
+  "verifying": "Verifying...",
+  "resendOTP": "Resend OTP",
+  "resending": "Resending...",
+  "changeEmail": "Change Email",
+  "resendOTPIn": "Resend OTP in",
+  "otpSentMessage": "We've sent a 6-digit code to"
+}

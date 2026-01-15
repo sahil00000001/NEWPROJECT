@@ -1,0 +1,41 @@
+{
+  "Support": "Sokongan",
+  "India": "India",
+  "Ireland": "Ireland",
+  "Netherlands": "Belanda",
+  "Singapore": "Singapura",
+  "United States": "Amerika Syarikat",
+  "United Kingdom": "United Kingdom",
+
+  "Support_Descriptions": {
+    "P1": "Kehilangan sepenuhnya akses kepada YondrOne, Kehilangan aliran kerja CAFM, Tiada pengguna YondrOne boleh log masuk, dan tiada penyelesaian alternatif yang mungkin",
+    "P2": "Ciri utama tidak tersedia, kesan besar kepada pengguna, mungkin ada penyelesaian alternatif",
+    "P3": "Isu ciri kecil, kesan terhad kepada pengguna, penyelesaian alternatif tersedia",
+    "P4": "Permintaan penambahbaikan atau isu kecil, kesan minimum kepada pengguna"
+  },
+
+  "YondrOne Support": "Sokongan YondrOne",
+  "Significantissuewithwidespreadimpact?": "Isu besar dengan kesan yang meluas?",
+  "Pleasecallthe": "Sila hubungi",
+  "YondrServiceDesk": "Meja Perkhidmatan Yondr",
+  "24hoursadayx7daysaweek": "24 jam sehari x 7 hari seminggu",
+
+  "Support_Instructions": {
+    "I1": "Untuk mengemukakan tiket sokongan YondrOne dengan keutamaan terendah, e-mel kepada",
+    "I2": "Untuk mengemukakan tiket sokongan dan menetapkan keutamaan sokongan secara manual."
+  },
+
+  "YondrHelp": "YondrHelp",
+  "directly": "secara langsung",
+  "EmailSupportTooltip": "E-mel",
+
+  "CreateSupportTicket": "Cipta Tiket Sokongan",
+  "YondrOneTicketPriorities": "Keutamaan Tiket YondrOne",
+  "Support_Titles": {
+    "P1": "Kritikal - Sistem Tidak Berfungsi",
+    "P2": "Tinggi - Kehilangan Ciri Kritikal",
+    "P3": "Sederhana - Ciri Tidak Kritikal",
+    "P4": "Rendah - Tiada Kesan kepada Pelanggan"
+  }
+}
+

@@ -1,0 +1,53 @@
+.custom-node {
+  .node-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px; // Reduced gap
+
+    .node-header {
+      .icon-label-group {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+
+        .node-icon {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: #4b5563;
+          min-width: 14px; // Fixed width for icon
+        }
+
+        .static-label {
+          font-size: 11px;
+          font-weight: 500;
+          color: #1f2937;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          max-width: 100px; // Control truncation
+          cursor: default;
+        }
+      }
+    }
+
+    .node-footer {
+      margin-top: 2px; // Reduced margin
+      width: 100%;
+
+      .display-name {
+        font-size: 10px;
+        color: #6b7280;
+        text-align: center;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        cursor: default;
+      }
+    }
+  }
+
+  &:hover {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "telemetry": "遥测",
+    "endpoints": "端点",
+    "tagName": "标签名称",
+    "source": "来源",
+    "unit": "单位",
+    "description": "描述",
+    "location": "位置",
+    "recordedAt": "记录时间",
+    "ingestedAt": "摄取时间",
+    "value": "数值"
+}

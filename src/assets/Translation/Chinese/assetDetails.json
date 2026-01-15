@@ -1,0 +1,9 @@
+{
+  "dataPoints": "数据点",
+  "failedFocusEndpoint": "无法聚焦端点",
+  "endPointName": "端点名称",
+  "description": "描述",
+  "source": "来源",
+  "currentValue": "当前值",
+  "focus": "聚焦"
+}

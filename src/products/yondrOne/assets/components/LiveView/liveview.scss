@@ -1,0 +1,269 @@
+// Chart Card styles
+.chart-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 8px;
+  height: 100%;
+  min-height: 450px;
+  box-shadow: none;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  transition: z-index 0s;
+}
+
+// Chart Header styles
+.chart-header {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  color: rgba(0, 0, 0, 0.6);
+  text-align: left;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  padding-bottom: 8px;
+}
+
+// Focus Mode Card styles
+.focus-mode-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin-bottom: 24px;
+  //   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+
+  @media (max-width: 600px) {
+    padding: 12px 16px;
+  }
+}
+
+// Focus Mode Container
+.focus-mode-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.focus-mode-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+// Sankey Card styles
+.sankey-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+
+  @media (max-width: 960px) {
+    padding: 16px;
+  }
+
+  @media (max-width: 600px) {
+    padding: 12px;
+  }
+}
+
+// Sankey Header styles
+.sankey-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+// Live Data Chip
+.live-data-chip {
+  margin-left: 8px;
+  background-color: #dcfce7;
+  color: #166534;
+  font-size: 11px;
+  height: 24px;
+  font-weight: 500;
+}
+
+// Sankey Content Container
+.sankey-content {
+  display: flex;
+  gap: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+  }
+
+  @media (min-width: 601px) and (max-width: 960px) {
+    flex-direction: column;
+  }
+
+  @media (min-width: 961px) {
+    flex-direction: row;
+  }
+}
+
+// Legend Container styles
+.legend-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background-color: #fff;
+  align-self: flex-start;
+  margin-top: 32px;
+  min-width: 140px;
+
+  @media (max-width: 960px) {
+    min-width: 120px;
+    margin-top: 16px;
+  }
+
+  @media (max-width: 600px) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    min-width: 100%;
+    margin-top: 8px;
+    justify-content: center;
+  }
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+.legend-text {
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.color-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  transition: opacity 0.3s;
+}
+
+// Relationship Legend styles
+.relationship-legend-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+  flex-wrap: wrap;
+
+  @media (max-width: 960px) {
+    gap: 16px;
+  }
+
+  @media (max-width: 600px) {
+    gap: 12px;
+    padding-top: 8px;
+  }
+}
+
+.relationship-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+}
+
+.no-endpoints-container {
+  margin-top: 16px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.empty-chart-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+// Main container wrapper
+.endpoints-wrapper {
+  margin-top: 16px;
+}
+
+// Sankey specific utility classes
+.sankey-loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.sankey-no-data-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.sankey-no-data-text {
+  margin-top: 16px;
+}
+
+.sankey-chart-wrapper {
+  flex: 1;
+  min-height: 100px;
+  overflow: visible;
+  width: 100%;
+}
+
+.sankey-empty-state {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+}
+
+.sankey-empty-text {
+  margin-top: 16px;
+  font-size: 14px;
+}

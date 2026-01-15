@@ -1,0 +1,18 @@
+{
+  "incident_management": {
+    "title": "事件管理",
+    "description": "任何造成影响的问题都应作为事件提出"
+  },
+  "corrective": {
+    "title": "纠正性维护",
+    "description": "开始纠正性维护"
+  },
+  "monitoring_control": {
+    "title": "监控与控制",
+    "description": "任何需要记录的事件都应通过此工单类型提出"
+  },
+  "maintenance_management": {
+    "title": "维护管理",
+    "description": "开始维护管理"
+  }
+}

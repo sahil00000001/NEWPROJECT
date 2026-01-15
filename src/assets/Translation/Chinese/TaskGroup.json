@@ -1,0 +1,21 @@
+{
+  "TaskGroupTitle": "任务组",
+  "CreateTaskGroup": "创建",
+  "MaintenanceGroup": "维护组",
+  "Description": "描述",
+  "Tasks": "任务",
+  "MaintenanceGroupPlaceholder": "输入维护组名称...",
+  "MaintenanceGroupName": "维护组名称",
+  "GroupDescriptionPlaceholder": "输入组描述...",
+  "GroupDescription": "组描述",
+  "MaintenanceTaskPlaceholder": "输入维护任务...",
+  "MaintenanceTask": "维护任务",
+  "EditTaskGroup": "编辑任务组",
+  "AddTaskGroup": "添加任务组",
+  "MaintenanceGroupNameRequired": "维护组名称为必填项",
+  "GroupDescriptionRequired": "组描述为必填项",
+  "MaintenanceTaskRequired": "维护任务为必填项",
+  "TaskGroupDeleted": "任务组删除成功",
+  "wrong": "出现错误，请重试",
+  "assetType": "资产类型"
+}

@@ -1,0 +1,89 @@
+.TaskChangesDrawerBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.TableContainer {
+  box-shadow: none;
+  border: 1px solid #e0e0e0;
+  max-height: calc(100vh - 200px);
+  height: 100%;
+  overflow: auto;
+}
+
+.Table {
+  border-collapse: separate;
+  border-spacing: 0;
+
+  &.isLoading{
+    height: 100%;
+  }
+}
+
+.TableHeaderCell {
+  font-weight: bold !important;
+  background-color: #f5f5f5 !important;
+  border-right: 1px solid #d0d0d0;
+  border-bottom: 1px solid #d0d0d0 !important;
+  padding: 16px;
+  font-size: 14px;
+}
+
+.TableRow {
+  background-color: inherit;
+
+  &.changed {
+    background-color: #fff3cd;
+  }
+
+  &:hover {
+    background-color: #f9f9f9;
+
+    &.changed {
+      background-color: #fff3cd;
+    }
+  }
+}
+
+.TableBodyCell {
+  font-weight: normal;
+  color: inherit;
+  border-right: 1px solid #d0d0d0 !important;
+  padding: 12px 16px !important;
+  font-size: 14px;
+
+  &.changed {
+    font-weight: bold;
+    color: #856404;
+  }
+}
+
+.LoaderContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.Loader {
+  width: 35px;
+  height: 35px;
+  border: 3px solid rgba(0, 0, 0, 0.1);
+  border-top: 3px solid #333333;
+  border-radius: 50%;
+  animation: spinTheLoader 1s linear infinite;
+}
+
+@keyframes spinTheLoader {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

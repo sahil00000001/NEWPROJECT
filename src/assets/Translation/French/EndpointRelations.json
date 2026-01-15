@@ -1,0 +1,17 @@
+{
+  "Telemetry": "Télémétrie",
+  "EndpointRelations": "Relations des Points de Terminaison",
+  "Relations": "Relations",
+  "EndpointName": "Nom du Point de Terminaison",
+  "Metric": "Métrique",
+  "Unit": "Unité",
+  "RecordedAt": "Enregistré le",
+  "IngestedAt": "Ingesté à",
+  "Value": "Valeur",
+  "AssetType": "Type d'Actif",
+  "LinkedAsset": "Actif Lié",
+  "MetricName": "Nom de la Métrique",
+  "MetricLocation": "Emplacement de la Métrique",
+  "Select Metric Name": "Sélectionner le Nom de la Métrique",
+  "Select Metric Location": "Sélectionner l'Emplacement de la Métrique"
+}

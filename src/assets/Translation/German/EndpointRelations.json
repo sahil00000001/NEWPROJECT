@@ -1,0 +1,17 @@
+{
+  "Telemetry": "Telemetrie",
+  "EndpointRelations": "Endpunktbeziehungen",
+  "Relations": "Beziehungen",
+  "EndpointName": "Endpunktname",
+  "Metric": "Metrik",
+  "Unit": "Einheit",
+  "RecordedAt": "Aufgezeichnet am",
+  "IngestedAt": "Eingespeist Am",
+  "Value": "Wert",
+  "AssetType": "Anlagentyp",
+  "LinkedAsset": "Verknüpftes Asset",
+  "MetricName": "Metrikname",
+  "MetricLocation": "Metrikstandort",
+  "Select Metric Name": "Metrikname auswählen",
+  "Select Metric Location": "Metrikstandort auswählen"
+}
